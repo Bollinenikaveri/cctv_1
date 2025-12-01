@@ -1,0 +1,92 @@
+[
+    {
+        "city": "Tokyo",
+        "country": "Japan",
+        "latitude": 35.6895,
+        "longitude": 139.6917,
+        "device_count": 1284,
+        "severity": "High",
+        "vulnerable_count": 892
+    },
+    {
+        "city": "New York",
+        "country": "USA",
+        "latitude": 40.7128,
+        "longitude": -74.0060,
+        "device_count": 2156,
+        "severity": "Critical",
+        "vulnerable_count": 1543
+    },
+    {
+        "city": "London",
+        "country": "UK",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "device_count": 987,
+        "severity": "High",
+        "vulnerable_count": 654
+    },
+    {
+        "city": "Mumbai",
+        "country": "India",
+        "latitude": 19.0760,
+        "longitude": 72.8777,
+        "device_count": 1876,
+        "severity": "Critical",
+        "vulnerable_count": 1342
+    },
+    {
+        "city": "Beijing",
+        "country": "China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "device_count": 3421,
+        "severity": "Critical",
+        "vulnerable_count": 2567
+    },
+    {
+        "city": "São Paulo",
+        "country": "Brazil",
+        "latitude": -23.5505,
+        "longitude": -46.6333,
+        "device_count": 1123,
+        "severity": "High",
+        "vulnerable_count": 789
+    },
+    {
+        "city": "Moscow",
+        "country": "Russia",
+        "latitude": 55.7558,
+        "longitude": 37.6173,
+        "device_count": 876,
+        "severity": "Medium",
+        "vulnerable_count": 432
+    },
+    {
+        "city": "Dubai",
+        "country": "UAE",
+        "latitude": 25.2048,
+        "longitude": 55.2708,
+        "device_count": 654,
+        "severity": "High",
+        "vulnerable_count": 487
+    },
+    {
+        "city": "Singapore",
+        "country": "Singapore",
+        "latitude": 1.3521,
+        "longitude": 103.8198,
+        "device_count": 543,
+        "severity": "Medium",
+        "vulnerable_count": 298
+    },
+    {
+        "city": "Seoul",
+        "country": "South Korea",
+        "latitude": 37.5665,
+        "longitude": 126.9780,
+        "device_count": 1432,
+        "severity": "High",
+        "vulnerable_count": 987
+    }
+]

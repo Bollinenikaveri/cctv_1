@@ -1,0 +1,128 @@
+{
+  "vulnerability_classification":{
+    "critical":{
+      "precision":0.8661616162,
+      "recall":1.0,
+      "f1-score":0.9282814614,
+      "support":343.0
+    },
+    "high":{
+      "precision":0.75,
+      "recall":0.0588235294,
+      "f1-score":0.1090909091,
+      "support":51.0
+    },
+    "low":{
+      "precision":0.0,
+      "recall":0.0,
+      "f1-score":0.0,
+      "support":4.0
+    },
+    "medium":{
+      "precision":0.0,
+      "recall":0.0,
+      "f1-score":0.0,
+      "support":2.0
+    },
+    "accuracy":0.865,
+    "macro avg":{
+      "precision":0.404040404,
+      "recall":0.2647058824,
+      "f1-score":0.2593430926,
+      "support":400.0
+    },
+    "weighted avg":{
+      "precision":0.8383585859,
+      "recall":0.865,
+      "f1-score":0.8099104441,
+      "support":400.0
+    }
+  },
+  "risk_regression":{
+    "mae":0.761541875
+  },
+  "attack_classification":{
+    "Brute Force":{
+      "precision":0.2307692308,
+      "recall":0.2441860465,
+      "f1-score":0.2372881356,
+      "support":86.0
+    },
+    "Firmware Exploit":{
+      "precision":0.1666666667,
+      "recall":0.1408450704,
+      "f1-score":0.1526717557,
+      "support":71.0
+    },
+    "ONVIF Takeover":{
+      "precision":0.25,
+      "recall":0.1368421053,
+      "f1-score":0.1768707483,
+      "support":95.0
+    },
+    "RTSP Hijack":{
+      "precision":0.1807228916,
+      "recall":0.223880597,
+      "f1-score":0.2,
+      "support":67.0
+    },
+    "Reconnaissance":{
+      "precision":0.2192982456,
+      "recall":0.3086419753,
+      "f1-score":0.2564102564,
+      "support":81.0
+    },
+    "accuracy":0.21,
+    "macro avg":{
+      "precision":0.2094914069,
+      "recall":0.2108791589,
+      "f1-score":0.2046481792,
+      "support":400.0
+    },
+    "weighted avg":{
+      "precision":0.213252697,
+      "recall":0.21,
+      "f1-score":0.2055460654,
+      "support":400.0
+    }
+  },
+  "exploit_classification":{
+    "Config Abuse":{
+      "precision":0.3461538462,
+      "recall":0.2432432432,
+      "f1-score":0.2857142857,
+      "support":111.0
+    },
+    "Credential Abuse":{
+      "precision":0.25,
+      "recall":0.2553191489,
+      "f1-score":0.2526315789,
+      "support":94.0
+    },
+    "Firmware Exploit":{
+      "precision":0.2409638554,
+      "recall":0.2040816327,
+      "f1-score":0.2209944751,
+      "support":98.0
+    },
+    "Protocol Abuse":{
+      "precision":0.3076923077,
+      "recall":0.4536082474,
+      "f1-score":0.3666666667,
+      "support":97.0
+    },
+    "accuracy":0.2875,
+    "macro avg":{
+      "precision":0.2862025023,
+      "recall":0.2890630681,
+      "f1-score":0.2815017516,
+      "support":400.0
+    },
+    "weighted avg":{
+      "precision":0.2884592215,
+      "recall":0.2875,
+      "f1-score":0.2817144484,
+      "support":400.0
+    }
+  }
+}

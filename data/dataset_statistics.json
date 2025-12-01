@@ -1,0 +1,57 @@
+{
+  "total_devices": 500,
+  "by_manufacturer": {
+    "Panasonic": 60,
+    "Hikvision": 50,
+    "Sony": 55,
+    "CP Plus": 59,
+    "Bosch": 53,
+    "Axis": 60,
+    "Dahua": 63,
+    "Vivotek": 47,
+    "Foscam": 53
+  },
+  "by_country": {
+    "Japan": 49,
+    "China": 62,
+    "India": 42,
+    "Canada": 56,
+    "United States": 53,
+    "Australia": 51,
+    "United Kingdom": 47,
+    "France": 54,
+    "Germany": 49,
+    "Brazil": 37
+  },
+  "by_risk_level": {
+    "CRITICAL": 233,
+    "HIGH": 140,
+    "MEDIUM": 35,
+    "LOW": 92
+  },
+  "total_vulnerabilities": 743,
+  "devices_with_vulnerabilities": 408,
+  "most_common_vulnerabilities": {
+    "CVE-2017-7921": 21,
+    "CVE-2021-33044": 32,
+    "CVE-2020-25078": 23,
+    "CVE-2020-12695": 202,
+    "CVE-2014-3566": 188,
+    "CVE-2018-10658": 39,
+    "CVE-2020-9497": 28,
+    "CVE-2021-36260": 26,
+    "CVE-2017-7995": 39,
+    "CVE-2019-5966": 18,
+    "CVE-2019-3948": 25,
+    "CVE-2019-3929": 18,
+    "CVE-2017-2849": 29,
+    "CVE-2018-6830": 27,
+    "CVE-2018-11526": 28
+  },
+  "avg_risk_score": 70.46,
+  "devices_online": 383,
+  "devices_offline": 117,
+  "rtsp_exposed_count": 500,
+  "http_only_count": 261,
+  "default_creds_risk_count": 114
+}

@@ -1,0 +1,70 @@
+{
+  "version": "v2_0",
+  "timestamp": "20251125_221353",
+  "models": [
+    "breach_probability",
+    "attack_type",
+    "impact_score",
+    "future_vulns"
+  ],
+  "metrics": {
+    "breach_probability": {
+      "mae": 2.914335439641036e-16,
+      "rmse": 2.914335439641036e-16,
+      "r2": -109.25,
+      "target": "continuous [0.0, 1.0]"
+    },
+    "attack_type": {
+      "f1_score": 1.0,
+      "classes": [
+        "denial_of_service"
+      ],
+      "n_classes": 1,
+      "target": "multiclass"
+    },
+    "impact_score": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "r2": 1.0,
+      "target": "continuous [0, 100]"
+    },
+    "future_vulns": {
+      "mae": 1.36,
+      "rmse": 1.5937377450509227,
+      "mape": 87.66666666666666,
+      "target": "integer count"
+    }
+  },
+  "feature_names": [
+    "open_ports_count",
+    "known_cve_count",
+    "cvss_max_score",
+    "exploit_available_count",
+    "default_password_status",
+    "weak_password_detected",
+    "encryption_enabled",
+    "external_access",
+    "firmware_age_days",
+    "patch_delay_days",
+    "insecure_services_count",
+    "traffic_volume_mbps",
+    "connection_count",
+    "anomaly_score",
+    "protocol_risk_score",
+    "geographic_risk_factor",
+    "device_exposure_hours",
+    "failed_auth_attempts",
+    "config_hardening_score",
+    "vendor_security_rating",
+    "manufacturer_encoded",
+    "model_encoded",
+    "os_type_encoded",
+    "protocol_type_encoded",
+    "region_encoded",
+    "device_type_encoded",
+    "scan_source_encoded",
+    "external_ip_detected_encoded",
+    "patch_status_encoded"
+  ],
+  "xgboost_used": false
+}

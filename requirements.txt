@@ -1,0 +1,39 @@
+# Core Framework
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6  # For file uploads
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+
+# Visualization
+plotly>=5.17.0
+folium>=0.14.0
+streamlit-folium>=0.20.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# PDF Generation
+reportlab>=4.0.0
+pillow>=10.0.0
+
+# Database
+sqlite3  # Built-in with Python
+# psycopg2-binary>=2.9.9  # Uncomment for PostgreSQL
+
+# Network Scanning
+# python-nmap>=0.7.1
+shodan>=1.31.0
+# scapy>=2.5.0
+
+# Utility
+requests>=2.31.0
+python-dateutil>=2.8.2
+pytz>=2023.3

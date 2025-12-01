@@ -1,0 +1,27 @@
+{
+  "$id": "cve_mapping.schema.json",
+  "type": "object",
+  "properties": {
+    "device_model": { "type": "string" },
+    "firmware_version": { "type": "string" },
+    "cves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cve_id": { "type": "string" },
+          "description": { "type": "string" },
+          "cvss_score": { "type": "number" },
+          "severity": { "enum": ["Low", "Medium", "High", "Critical"] },
+          "exploitability": { "type": "string" },
+          "patch": { "type": "string" }
+        },
+        "required": ["cve_id", "cvss_score", "severity"]
+      }
+    }
+  },
+  "required": ["device_model", "firmware_version", "cves"]
+}
+
+
+

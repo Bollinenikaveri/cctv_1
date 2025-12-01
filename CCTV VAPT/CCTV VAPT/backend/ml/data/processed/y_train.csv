@@ -1,0 +1,1601 @@
+vulnerability_class,risk_score,attack_type,exploitation_method
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,99.23,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,86.63,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,99.47,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,91.27,ONVIF Takeover,Config Abuse
+critical,96.67,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,98.2,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,90.83,Firmware Exploit,Config Abuse
+critical,84.5,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+high,65.03,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,79.27,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+high,63.57,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,89.37,RTSP Hijack,Protocol Abuse
+critical,82.13,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,86.83,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,67.0,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+low,55.7,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,99.5,Reconnaissance,Protocol Abuse
+critical,93.83,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,95.63,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,85.13,ONVIF Takeover,Protocol Abuse
+critical,82.03,Brute Force,Credential Abuse
+critical,93.57,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,96.1,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,93.7,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+high,70.33,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,83.9,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,86.43,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,83.63,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,95.33,ONVIF Takeover,Credential Abuse
+critical,95.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,95.67,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,90.87,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+high,63.17,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,75.47,RTSP Hijack,Config Abuse
+critical,94.6,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,89.17,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,80.93,RTSP Hijack,Protocol Abuse
+high,70.07,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,88.0,Firmware Exploit,Config Abuse
+critical,93.77,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+high,75.73,Brute Force,Firmware Exploit
+high,66.33,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,84.43,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+high,78.53,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,53.3,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,96.57,ONVIF Takeover,Protocol Abuse
+critical,96.87,RTSP Hijack,Config Abuse
+critical,86.7,Reconnaissance,Config Abuse
+critical,83.53,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,86.13,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,84.37,Reconnaissance,Config Abuse
+critical,86.73,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+high,54.37,Reconnaissance,Firmware Exploit
+critical,85.67,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+high,72.73,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+high,79.13,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,77.2,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,82.43,Reconnaissance,Protocol Abuse
+high,75.13,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+high,60.37,RTSP Hijack,Config Abuse
+high,58.4,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,97.7,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,66.67,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,90.67,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,98.87,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,71.0,RTSP Hijack,Firmware Exploit
+critical,81.77,Brute Force,Firmware Exploit
+critical,99.97,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+high,69.13,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+high,75.97,Reconnaissance,Protocol Abuse
+high,63.77,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,78.27,Brute Force,Protocol Abuse
+high,63.57,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,84.57,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,89.8,Firmware Exploit,Credential Abuse
+critical,99.5,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,85.27,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,83.83,ONVIF Takeover,Protocol Abuse
+low,45.9,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+high,63.07,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,90.97,Brute Force,Config Abuse
+critical,89.07,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,87.13,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,89.57,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+high,67.43,Firmware Exploit,Config Abuse
+medium,58.47,ONVIF Takeover,Firmware Exploit
+critical,98.67,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,71.63,ONVIF Takeover,Firmware Exploit
+critical,87.03,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,96.07,RTSP Hijack,Credential Abuse
+critical,95.9,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,94.97,ONVIF Takeover,Credential Abuse
+critical,99.93,Reconnaissance,Credential Abuse
+critical,94.77,Firmware Exploit,Protocol Abuse
+high,70.03,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,87.93,Firmware Exploit,Config Abuse
+critical,84.33,Firmware Exploit,Protocol Abuse
+critical,98.87,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+high,78.47,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,80.97,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,94.27,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,91.07,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,83.63,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,86.47,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,99.57,Brute Force,Config Abuse
+high,76.37,Firmware Exploit,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,83.9,Reconnaissance,Protocol Abuse
+critical,92.7,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+high,79.53,Brute Force,Config Abuse
+critical,95.07,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+low,50.7,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,99.7,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,72.67,ONVIF Takeover,Config Abuse
+high,79.1,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+high,79.57,RTSP Hijack,Protocol Abuse
+critical,91.5,Reconnaissance,Protocol Abuse
+high,46.87,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,99.77,Reconnaissance,Credential Abuse
+critical,83.5,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,87.53,Firmware Exploit,Config Abuse
+high,67.8,RTSP Hijack,Credential Abuse
+critical,80.77,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,78.5,Firmware Exploit,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,93.73,Firmware Exploit,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+high,74.93,Firmware Exploit,Config Abuse
+critical,86.4,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,98.7,ONVIF Takeover,Firmware Exploit
+high,70.53,Brute Force,Firmware Exploit
+critical,81.47,RTSP Hijack,Config Abuse
+critical,89.97,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,99.1,Firmware Exploit,Firmware Exploit
+critical,80.53,RTSP Hijack,Firmware Exploit
+critical,82.93,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,98.17,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,93.03,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,99.87,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,96.13,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,83.6,RTSP Hijack,Firmware Exploit
+critical,98.67,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,97.77,Brute Force,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+high,77.37,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,80.37,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,76.03,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,96.17,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,83.27,Firmware Exploit,Firmware Exploit
+critical,92.07,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,88.47,ONVIF Takeover,Firmware Exploit
+critical,84.97,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+high,70.47,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,85.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,74.1,RTSP Hijack,Credential Abuse
+critical,89.27,ONVIF Takeover,Config Abuse
+high,64.97,RTSP Hijack,Protocol Abuse
+critical,85.27,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+medium,52.53,Reconnaissance,Config Abuse
+high,66.8,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,86.07,Brute Force,Credential Abuse
+high,62.43,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,88.27,Reconnaissance,Firmware Exploit
+critical,89.07,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,56.27,RTSP Hijack,Protocol Abuse
+high,68.57,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,52.8,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,93.1,Firmware Exploit,Credential Abuse
+high,70.33,Reconnaissance,Credential Abuse
+critical,98.97,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,80.17,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,83.37,RTSP Hijack,Credential Abuse
+critical,58.13,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,96.67,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,62.6,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,70.3,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,95.27,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,54.2,Firmware Exploit,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,97.5,Reconnaissance,Firmware Exploit
+critical,91.17,Reconnaissance,Credential Abuse
+high,63.9,Brute Force,Firmware Exploit
+critical,97.07,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Firmware Exploit
+medium,50.67,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+high,74.53,RTSP Hijack,Protocol Abuse
+high,61.93,Firmware Exploit,Protocol Abuse
+critical,93.53,Reconnaissance,Config Abuse
+critical,99.6,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,64.07,RTSP Hijack,Protocol Abuse
+high,69.83,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+medium,51.9,Reconnaissance,Protocol Abuse
+critical,87.1,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,99.97,Brute Force,Protocol Abuse
+high,79.77,ONVIF Takeover,Firmware Exploit
+critical,58.53,RTSP Hijack,Config Abuse
+high,77.03,Brute Force,Credential Abuse
+critical,98.6,RTSP Hijack,Protocol Abuse
+critical,82.67,Reconnaissance,Protocol Abuse
+high,60.13,RTSP Hijack,Firmware Exploit
+critical,94.9,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,85.67,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,90.07,Brute Force,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,90.77,Reconnaissance,Credential Abuse
+critical,87.07,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,97.93,RTSP Hijack,Config Abuse
+critical,91.17,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,84.2,Reconnaissance,Config Abuse
+critical,94.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,76.3,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,81.87,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+high,72.53,RTSP Hijack,Firmware Exploit
+critical,80.03,Reconnaissance,Config Abuse
+critical,90.33,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+high,77.4,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,94.93,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,93.73,RTSP Hijack,Protocol Abuse
+critical,98.67,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+high,75.73,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+high,77.1,RTSP Hijack,Protocol Abuse
+high,79.13,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,70.53,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,84.63,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,80.73,Brute Force,Protocol Abuse
+critical,95.87,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,82.53,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,99.73,Firmware Exploit,Credential Abuse
+high,66.57,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,91.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,91.13,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,81.13,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,82.03,Firmware Exploit,Credential Abuse
+critical,89.03,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,99.73,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,95.27,RTSP Hijack,Config Abuse
+critical,82.63,RTSP Hijack,Credential Abuse
+critical,96.33,RTSP Hijack,Config Abuse
+high,76.13,Brute Force,Protocol Abuse
+critical,97.37,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+high,66.8,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,82.2,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,84.93,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,96.77,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+high,75.03,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+high,77.87,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+high,73.53,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,92.4,Brute Force,Config Abuse
+high,58.93,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,86.0,ONVIF Takeover,Protocol Abuse
+critical,99.43,Brute Force,Protocol Abuse
+critical,98.77,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,91.47,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+high,77.33,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,78.3,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,94.2,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+high,70.17,Brute Force,Protocol Abuse
+high,78.93,ONVIF Takeover,Config Abuse
+high,73.93,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,85.7,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,93.5,Brute Force,Protocol Abuse
+critical,92.87,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,77.2,ONVIF Takeover,Config Abuse
+high,72.47,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,97.87,RTSP Hijack,Credential Abuse
+critical,97.37,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+low,58.7,ONVIF Takeover,Firmware Exploit
+high,69.6,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,99.67,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+high,67.57,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,91.17,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,96.23,Brute Force,Protocol Abuse
+high,72.17,Firmware Exploit,Credential Abuse
+critical,98.37,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,98.7,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+high,71.17,Firmware Exploit,Protocol Abuse
+critical,99.6,Firmware Exploit,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,76.17,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,83.63,Firmware Exploit,Firmware Exploit
+critical,94.97,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,96.57,Brute Force,Protocol Abuse
+critical,91.43,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,96.47,Brute Force,Protocol Abuse
+critical,93.23,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,90.5,Brute Force,Protocol Abuse
+critical,96.0,RTSP Hijack,Firmware Exploit
+high,70.8,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+high,62.6,ONVIF Takeover,Credential Abuse
+high,69.33,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,93.8,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,99.6,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Protocol Abuse
+high,74.83,Reconnaissance,Firmware Exploit
+critical,99.3,RTSP Hijack,Protocol Abuse
+critical,94.8,Brute Force,Config Abuse
+critical,86.2,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,93.57,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,85.5,Firmware Exploit,Protocol Abuse
+critical,80.07,Brute Force,Credential Abuse
+high,74.47,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,82.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,77.13,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,95.3,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+high,79.87,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,96.53,Reconnaissance,Firmware Exploit
+critical,88.83,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,90.33,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,74.97,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,86.27,Brute Force,Firmware Exploit
+critical,80.3,Brute Force,Credential Abuse
+critical,92.5,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,80.43,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,85.47,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+high,73.73,RTSP Hijack,Protocol Abuse
+critical,85.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,83.77,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+high,78.93,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,63.37,Firmware Exploit,Credential Abuse
+high,75.27,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,81.03,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,85.63,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+high,66.23,ONVIF Takeover,Protocol Abuse
+critical,92.1,Reconnaissance,Protocol Abuse
+high,61.03,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,97.37,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+high,75.73,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,59.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,96.57,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,84.97,Reconnaissance,Firmware Exploit
+critical,95.3,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+medium,57.87,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,87.33,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,91.73,RTSP Hijack,Credential Abuse
+critical,91.77,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,41.63,Reconnaissance,Config Abuse
+critical,48.33,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+high,75.33,RTSP Hijack,Config Abuse
+critical,93.37,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+high,72.17,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,97.23,Brute Force,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,82.03,RTSP Hijack,Firmware Exploit
+critical,91.43,ONVIF Takeover,Protocol Abuse
+critical,99.57,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,90.93,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,95.47,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,49.7,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,94.47,RTSP Hijack,Protocol Abuse
+critical,96.73,RTSP Hijack,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,49.37,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+high,79.3,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+high,76.67,Brute Force,Credential Abuse
+critical,83.1,Brute Force,Firmware Exploit
+critical,92.8,Reconnaissance,Firmware Exploit
+critical,89.4,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,85.2,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,92.23,Brute Force,Credential Abuse
+high,71.77,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,88.97,Brute Force,Config Abuse
+high,69.9,RTSP Hijack,Config Abuse
+critical,89.8,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,69.87,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,90.87,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,83.1,Firmware Exploit,Credential Abuse
+high,53.97,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,96.4,Firmware Exploit,Firmware Exploit
+critical,90.33,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,77.37,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,77.27,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+high,79.5,Firmware Exploit,Credential Abuse
+high,73.97,RTSP Hijack,Protocol Abuse
+critical,91.87,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,96.53,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,77.17,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,88.97,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,81.37,Brute Force,Protocol Abuse
+critical,99.03,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,83.6,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,55.3,Reconnaissance,Config Abuse
+high,79.8,Firmware Exploit,Config Abuse
+critical,83.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,63.03,Brute Force,Firmware Exploit
+high,69.47,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,91.33,Reconnaissance,Config Abuse
+critical,97.1,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,86.83,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,81.8,Firmware Exploit,Protocol Abuse
+high,66.47,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,87.27,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+high,77.73,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,95.87,ONVIF Takeover,Firmware Exploit
+critical,80.2,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,94.03,Reconnaissance,Firmware Exploit
+critical,90.47,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+high,71.37,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,92.57,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+high,65.13,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+high,61.67,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+high,56.97,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+high,63.67,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+high,76.27,Reconnaissance,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,96.13,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,98.9,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,92.53,Brute Force,Config Abuse
+high,71.33,ONVIF Takeover,Credential Abuse
+critical,94.47,Firmware Exploit,Firmware Exploit
+critical,91.9,ONVIF Takeover,Protocol Abuse
+critical,93.27,Firmware Exploit,Config Abuse
+high,75.8,Reconnaissance,Firmware Exploit
+high,63.4,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,89.1,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,91.17,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,98.23,Reconnaissance,Protocol Abuse
+high,53.07,ONVIF Takeover,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,99.83,Firmware Exploit,Credential Abuse
+high,68.1,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+medium,55.07,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,75.03,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+high,67.37,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,91.93,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,90.83,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,90.27,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,84.17,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,84.03,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,88.77,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,83.87,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,94.83,RTSP Hijack,Credential Abuse
+high,66.7,Brute Force,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+high,63.93,Reconnaissance,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,95.37,Brute Force,Config Abuse
+critical,89.07,Firmware Exploit,Credential Abuse
+high,62.3,RTSP Hijack,Credential Abuse
+critical,87.97,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,65.63,Reconnaissance,Protocol Abuse
+critical,91.17,RTSP Hijack,Firmware Exploit
+critical,90.33,Firmware Exploit,Config Abuse
+critical,92.1,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,90.1,RTSP Hijack,Credential Abuse
+critical,99.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+high,68.9,RTSP Hijack,Credential Abuse
+high,74.27,ONVIF Takeover,Protocol Abuse
+high,63.43,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,87.37,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+low,51.67,ONVIF Takeover,Credential Abuse
+high,77.57,RTSP Hijack,Firmware Exploit
+high,74.63,RTSP Hijack,Firmware Exploit
+critical,92.67,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,97.93,Reconnaissance,Credential Abuse
+critical,93.13,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,83.87,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,86.23,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,90.57,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,98.4,RTSP Hijack,Firmware Exploit
+high,79.1,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,86.17,ONVIF Takeover,Credential Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,89.17,Reconnaissance,Config Abuse
+high,73.43,ONVIF Takeover,Protocol Abuse
+critical,85.03,Brute Force,Firmware Exploit
+critical,86.37,Firmware Exploit,Firmware Exploit
+high,74.37,ONVIF Takeover,Config Abuse
+critical,89.6,Firmware Exploit,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,72.1,ONVIF Takeover,Protocol Abuse
+critical,84.9,RTSP Hijack,Config Abuse
+critical,89.73,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,83.2,Reconnaissance,Config Abuse
+critical,80.67,Firmware Exploit,Firmware Exploit
+critical,84.47,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,88.9,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,77.33,RTSP Hijack,Credential Abuse
+high,68.2,ONVIF Takeover,Config Abuse
+high,74.03,RTSP Hijack,Config Abuse
+critical,87.27,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,84.6,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,94.07,ONVIF Takeover,Firmware Exploit
+high,78.33,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,93.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,91.33,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,78.7,Brute Force,Config Abuse
+critical,91.8,Brute Force,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,47.13,RTSP Hijack,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,63.03,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,92.87,ONVIF Takeover,Config Abuse
+critical,86.6,Firmware Exploit,Credential Abuse
+high,79.93,ONVIF Takeover,Config Abuse
+high,63.33,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,85.47,Reconnaissance,Config Abuse
+critical,94.07,RTSP Hijack,Credential Abuse
+critical,87.3,Firmware Exploit,Config Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,97.17,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+low,60.0,ONVIF Takeover,Firmware Exploit
+critical,91.53,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,95.2,Firmware Exploit,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+high,72.73,Reconnaissance,Credential Abuse
+high,76.17,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+high,70.0,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,93.37,RTSP Hijack,Protocol Abuse
+critical,98.93,Firmware Exploit,Firmware Exploit
+critical,98.6,Reconnaissance,Config Abuse
+critical,86.33,RTSP Hijack,Credential Abuse
+critical,91.07,ONVIF Takeover,Credential Abuse
+high,59.33,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+high,51.23,RTSP Hijack,Protocol Abuse
+critical,93.73,Brute Force,Credential Abuse
+high,64.9,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,67.23,ONVIF Takeover,Firmware Exploit
+critical,87.87,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+high,71.87,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,91.73,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Firmware Exploit
+high,75.23,Reconnaissance,Credential Abuse
+high,77.9,Brute Force,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,98.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,90.2,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,95.83,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,67.27,RTSP Hijack,Credential Abuse
+critical,96.67,RTSP Hijack,Config Abuse
+critical,83.87,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,82.07,ONVIF Takeover,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,85.07,RTSP Hijack,Protocol Abuse
+high,70.9,Brute Force,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+high,63.2,Brute Force,Config Abuse
+critical,90.4,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,90.63,ONVIF Takeover,Protocol Abuse
+critical,98.2,Brute Force,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,72.5,ONVIF Takeover,Credential Abuse
+critical,85.83,Firmware Exploit,Protocol Abuse
+critical,96.13,Firmware Exploit,Protocol Abuse
+high,75.63,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+medium,50.87,RTSP Hijack,Credential Abuse
+critical,90.5,ONVIF Takeover,Protocol Abuse
+critical,99.57,Firmware Exploit,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,78.93,RTSP Hijack,Config Abuse
+critical,97.53,Firmware Exploit,Protocol Abuse
+critical,46.33,ONVIF Takeover,Firmware Exploit
+high,78.63,Firmware Exploit,Config Abuse
+critical,80.43,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,81.1,Firmware Exploit,Config Abuse
+critical,83.3,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,97.23,ONVIF Takeover,Firmware Exploit
+critical,95.4,ONVIF Takeover,Credential Abuse
+critical,86.3,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,99.73,Brute Force,Protocol Abuse
+high,77.9,Brute Force,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Credential Abuse
+high,68.53,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,89.63,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,82.63,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+high,74.47,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+high,66.77,Brute Force,Firmware Exploit
+critical,97.9,Brute Force,Protocol Abuse
+high,71.27,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+high,79.73,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+high,75.97,Firmware Exploit,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+high,66.23,RTSP Hijack,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,89.87,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+high,60.57,RTSP Hijack,Firmware Exploit
+high,75.03,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,83.9,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,62.57,Brute Force,Credential Abuse
+critical,80.73,Brute Force,Firmware Exploit
+critical,99.1,ONVIF Takeover,Credential Abuse
+high,64.8,RTSP Hijack,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+high,60.27,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,87.7,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Brute Force,Credential Abuse
+high,75.03,Reconnaissance,Credential Abuse
+critical,81.03,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,98.33,Firmware Exploit,Credential Abuse
+critical,94.43,ONVIF Takeover,Protocol Abuse
+critical,95.73,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,85.33,Reconnaissance,Protocol Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,90.1,Firmware Exploit,Protocol Abuse
+critical,81.5,Brute Force,Protocol Abuse
+high,76.37,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Brute Force,Protocol Abuse
+high,64.13,Firmware Exploit,Credential Abuse
+high,71.2,Reconnaissance,Firmware Exploit
+critical,88.37,RTSP Hijack,Credential Abuse
+critical,97.37,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,97.83,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,Firmware Exploit,Config Abuse
+critical,96.63,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+high,74.4,Reconnaissance,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,90.1,Reconnaissance,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,95.37,ONVIF Takeover,Config Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,96.57,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Brute Force,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,86.73,RTSP Hijack,Firmware Exploit
+critical,86.9,Reconnaissance,Firmware Exploit
+high,62.43,ONVIF Takeover,Protocol Abuse
+critical,80.7,ONVIF Takeover,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+high,77.27,ONVIF Takeover,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+low,56.43,ONVIF Takeover,Firmware Exploit
+critical,100.0,Brute Force,Credential Abuse
+critical,81.33,Firmware Exploit,Firmware Exploit
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,56.27,Firmware Exploit,Credential Abuse
+critical,95.5,Firmware Exploit,Credential Abuse
+high,73.23,ONVIF Takeover,Firmware Exploit
+high,74.8,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Config Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,89.57,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,91.33,Firmware Exploit,Credential Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,97.4,ONVIF Takeover,Firmware Exploit
+critical,90.17,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,87.73,Brute Force,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+high,64.43,Reconnaissance,Credential Abuse
+critical,97.7,ONVIF Takeover,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,86.5,Brute Force,Credential Abuse
+critical,85.03,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,98.47,RTSP Hijack,Protocol Abuse
+critical,88.8,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,100.0,Brute Force,Credential Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,96.2,Brute Force,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,83.9,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,85.3,Firmware Exploit,Firmware Exploit
+critical,98.7,Brute Force,Credential Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,100.0,Brute Force,Config Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,83.0,ONVIF Takeover,Config Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,81.43,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Credential Abuse
+critical,89.0,RTSP Hijack,Config Abuse
+critical,98.2,RTSP Hijack,Credential Abuse
+critical,100.0,Firmware Exploit,Config Abuse
+critical,100.0,Firmware Exploit,Credential Abuse
+critical,86.93,Reconnaissance,Protocol Abuse
+critical,85.63,RTSP Hijack,Protocol Abuse
+critical,84.83,Firmware Exploit,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,99.87,ONVIF Takeover,Protocol Abuse
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,86.07,ONVIF Takeover,Protocol Abuse
+critical,98.1,Firmware Exploit,Firmware Exploit
+critical,84.37,Brute Force,Config Abuse
+critical,99.0,Firmware Exploit,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,84.5,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Protocol Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,RTSP Hijack,Protocol Abuse
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,Reconnaissance,Credential Abuse
+critical,100.0,ONVIF Takeover,Credential Abuse
+critical,84.7,RTSP Hijack,Protocol Abuse
+high,75.13,Brute Force,Credential Abuse
+critical,80.63,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+high,76.43,Firmware Exploit,Credential Abuse
+high,78.77,Reconnaissance,Firmware Exploit
+critical,92.53,RTSP Hijack,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,99.17,ONVIF Takeover,Firmware Exploit
+high,67.4,Firmware Exploit,Config Abuse
+critical,96.23,ONVIF Takeover,Firmware Exploit
+critical,92.27,Reconnaissance,Credential Abuse
+critical,100.0,Brute Force,Credential Abuse
+high,64.0,Brute Force,Config Abuse
+critical,98.87,Reconnaissance,Firmware Exploit
+critical,100.0,ONVIF Takeover,Firmware Exploit
+critical,100.0,Reconnaissance,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,93.17,ONVIF Takeover,Credential Abuse
+medium,55.37,Brute Force,Protocol Abuse
+critical,100.0,Reconnaissance,Config Abuse
+critical,100.0,Firmware Exploit,Firmware Exploit
+critical,100.0,RTSP Hijack,Config Abuse
+critical,100.0,Reconnaissance,Protocol Abuse
+critical,100.0,Firmware Exploit,Protocol Abuse
+critical,100.0,Brute Force,Protocol Abuse
+critical,100.0,RTSP Hijack,Protocol Abuse
+high,76.6,Brute Force,Config Abuse
+critical,95.7,Brute Force,Credential Abuse
+critical,100.0,Brute Force,Config Abuse

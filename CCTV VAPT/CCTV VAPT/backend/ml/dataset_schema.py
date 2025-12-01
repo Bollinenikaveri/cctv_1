@@ -1,0 +1,58 @@
+"""Dataset schema definition for CCTV vulnerability ML models."""
+
+FEATURES = [
+    "default_creds",
+    "weak_password",
+    "rtsp_anonymous_access",
+    "onvif_auth_status",
+    "open_ports_count",
+    "open_ports_list",
+    "service_banner",
+    "firmware_version",
+    "firmware_age_days",
+    "protocol_security_score",
+    "known_cve_count",
+    "encryption_enabled",
+    "cloud_exposure",
+    "snapshot_leak",
+    "telnet_enabled",
+    "ssh_config_score",
+    "attack_surface_score",
+    "password_policy_strength",
+    "device_geo_exposure",
+    "external_ip_exposed",
+    "vendor",
+    "model",
+    "device_type",
+    "cve_severity_max",
+    "network_segment_exposure",
+    "dos_resilience",
+    "brute_force_resilience",
+    "udp_flood_resilience",
+    "http_hardening_score",
+    "firmware_integrity_score",
+    "device_uptime_days",
+    "failed_login_24h",
+    "credential_rotation_days",
+    "vulnerability_density",
+    "config_drift_score",
+    "camera_cluster_size",
+    "exposed_services",
+    "media_encryption_strength",
+    "log_retention_days",
+    "backup_status",
+    "physical_tamper_resistance",
+    "maintenance_window_days",
+    "incident_history_score",
+    "global_exposure_index",
+]
+
+TARGETS = {
+    "vulnerability_class": ["low", "medium", "high", "critical"],
+    "risk_score": (0, 100),
+    "attack_type": ["Brute Force", "RTSP Hijack", "Firmware Exploit", "ONVIF Takeover", "Reconnaissance"],
+    "exploitation_method": ["Credential Abuse", "Protocol Abuse", "Firmware Exploit", "Config Abuse"],
+}
+
+
+

@@ -1,0 +1,37 @@
+cctv_security_system/
+│
+├── config/
+│   └── settings.json
+│
+├── data/
+│   ├── sample_scan_results.json
+│   ├── sample_pentest_results.json
+│   └── training_dataset.csv
+│
+├── database/
+│   ├── schema.sql
+│   └── cctv.db
+│
+├── scanner/
+│   └── simulated_scanner.py
+│
+├── pentest/
+│   └── simulated_pentest.py
+│
+├── ml/
+│   ├── prepare_dataset.py
+│   ├── train_model.py
+│   └── model.pkl
+│
+├── backend/
+│   ├── main_api.py
+│   └── db_utils.py
+│
+├── dashboard/
+│   └── app.py
+│
+├── scripts/
+│   ├── init_db.py
+│   └── load_sample_data.py
+│
+└── requirements.txt

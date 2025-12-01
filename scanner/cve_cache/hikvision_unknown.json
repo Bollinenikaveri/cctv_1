@@ -1,0 +1,95 @@
+[
+  {
+    "cve_id": "CVE-2023-6893",
+    "description": "A vulnerability was found in Hikvision Intercom Broadcasting System 3.0.3_20201113_RELEASE(HIK) and classified as problematic. Affected by this issue is some unknown functionality of the file /php/exportrecord.php. The manipulation of the argument downname with the input C:\\ICPAS\\Wnmp\\WWW\\php\\conversion.php leads to path traversal. The exploit has been disclosed to the public and may be used. Upgrading to version 4.1.0 is able to address this issue. It is recommended to upgrade the affected component. The identifier of this vulnerability is VDB-248252.",
+    "cvss_score": 4.3,
+    "severity": "MEDIUM",
+    "published_date": "2023-12-17T07:15:07.137",
+    "references": [
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/download.md",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248252",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?id.248252",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/download.md",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248252",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      }
+    ],
+    "vendor": "hikvision",
+    "product": "Unknown"
+  },
+  {
+    "cve_id": "CVE-2023-6894",
+    "description": "A vulnerability was found in Hikvision Intercom Broadcasting System 3.0.3_20201113_RELEASE(HIK). It has been classified as problematic. This affects an unknown part of the file access/html/system.html of the component Log File Handler. The manipulation leads to information disclosure. The exploit has been disclosed to the public and may be used. Upgrading to version 4.1.0 is able to address this issue. It is recommended to upgrade the affected component. The identifier VDB-248253 was assigned to this vulnerability.",
+    "cvss_score": 4.3,
+    "severity": "MEDIUM",
+    "published_date": "2023-12-17T08:15:06.833",
+    "references": [
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/unaccess.md",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248253",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?id.248253",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/unaccess.md",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248253",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      }
+    ],
+    "vendor": "hikvision",
+    "product": "Unknown"
+  },
+  {
+    "cve_id": "CVE-2023-6895",
+    "description": "A vulnerability was found in Hikvision Intercom Broadcasting System 3.0.3_20201113_RELEASE(HIK). It has been declared as critical. This vulnerability affects unknown code of the file /php/ping.php. The manipulation of the argument jsondata[ip] with the input netstat -ano leads to os command injection. The exploit has been disclosed to the public and may be used. Upgrading to version 4.1.0 is able to address this issue. It is recommended to upgrade the affected component. VDB-248254 is the identifier assigned to this vulnerability.",
+    "cvss_score": 6.3,
+    "severity": "MEDIUM",
+    "published_date": "2023-12-17T08:15:07.173",
+    "references": [
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/rce.md",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248254",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?id.248254",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://github.com/willchen0011/cve/blob/main/rce.md",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.248254",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      }
+    ],
+    "vendor": "hikvision",
+    "product": "Unknown"
+  }
+]

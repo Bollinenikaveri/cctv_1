@@ -1,0 +1,24 @@
+{
+  "$id": "ml_prediction.schema.json",
+  "type": "object",
+  "properties": {
+    "breach_probability": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "attack_type": { "type": "string" },
+    "impact_score": { "type": "number" },
+    "future_vulnerability_prediction": { "enum": ["Low", "Medium", "High"] },
+    "feature_importance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "value": { "type": "number" }
+        }
+      }
+    }
+  },
+  "required": ["breach_probability", "attack_type", "impact_score"]
+}
+
+
+

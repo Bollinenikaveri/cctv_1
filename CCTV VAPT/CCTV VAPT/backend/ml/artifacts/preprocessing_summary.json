@@ -1,0 +1,17 @@
+{
+  "records": 2000,
+  "features": 47,
+  "numeric_features": 42,
+  "categorical_features": 5,
+  "train_samples": 1600,
+  "test_samples": 400,
+  "preprocessed_shape": [
+    1600,
+    62
+  ],
+  "artifacts": {
+    "data": "C:\\Users\\Abel\\OneDrive\\Desktop\\CCTV\\backend\\ml\\artifacts\\processed_data.npz",
+    "pipeline": "C:\\Users\\Abel\\OneDrive\\Desktop\\CCTV\\backend\\ml\\artifacts\\feature_pipeline.pkl",
+    "encoders": "C:\\Users\\Abel\\OneDrive\\Desktop\\CCTV\\backend\\ml\\artifacts\\label_encoders.pkl"
+  }
+}

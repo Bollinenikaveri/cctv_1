@@ -1,0 +1,6 @@
+{
+  "MODE": "simulation",
+  "SHODAN_API_KEY": "9XLSlyKvkvhv5TmiCiheyuFHcX0PdUBQ",
+  "LAB_IP_RANGE": "192.168.1.0/24",
+  "MODEL_VERSION": "v1"
+}

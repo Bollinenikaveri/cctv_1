@@ -1,0 +1,26 @@
+{
+  "$id": "port_scan.schema.json",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "ports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "port": { "type": "integer" },
+          "service": { "type": "string" },
+          "protocol": { "type": "string" },
+          "state": { "type": "string" },
+          "latency": { "type": "number" }
+        }
+      }
+    },
+    "os_fingerprint": { "type": "string" },
+    "firmware_signature": { "type": "string" }
+  },
+  "required": ["device_id", "ports"]
+}
+
+
+

@@ -1,0 +1,501 @@
+device_id,ip_address,latitude,longitude,device_type,device_type2,manufacturer,model_number,firmware_version,os_type,region,open_ports_count,port_list,protocol_type,encryption_enabled,external_access,external_ip_detected,default_password_status,weak_password_detected,insecure_services_count,known_cve_count,patch_status,scan_source
+1001,103.186.230.38,11.00555,76.96612,CCTV,DVR,M DEVRAJ AND ASSOCIATES,CAM-688B,v2.3.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1002,59.92.235.198,8.88113,76.58469,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-177C,v2.1.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1003,103.248.242.145,21.74015,70.28256,CCTV,DVR,SPEED TOUCH PRIVATE LIMITED,SPE-5737,v2.9.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1004,103.38.15.173,9.96667,76.26667,CCTV,DVR,DWAN SUPPORTS P LTD,CAM-977C,v4.9.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1005,111.91.229.12,28.65195,77.23149,CCTV,DVR,Star Broadband Services,STA-8073,v2.3.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1006,115.245.136.13,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-5502,v4.7.13,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1007,59.92.52.4,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-433D,v4.6.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1008,49.205.175.12,28.65195,77.23149,CCTV,DVR,ACTFIBERNET-Delhi,CAM-678C,v3.5.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1009,47.247.203.233,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-4990,v4.6.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1010,203.189.245.188,19.07283,72.88261,CCTV,DVR,Skyline Network,SKY-8990,v3.7.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1011,115.241.155.7,24.58584,73.71346,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-157B,v3.4.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1012,115.247.108.210,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-667C,v4.9.14,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1013,182.70.14.95,18.51957,73.85535,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",CAM-418B,v4.8.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1014,115.244.188.154,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-902D,v3.0.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1015,59.98.40.74,9.919,78.11953,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-2751,v2.4.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1016,103.47.18.92,28.66535,77.43915,CCTV,DVR,Home Broadband Services LLP,HOM-5918,v3.0.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1017,103.157.194.58,26.83928,80.92313,CCTV,DVR,Squaretel,CAM-238D,v4.9.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1018,115.240.235.91,13.00334,80.19614,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-769B,v4.7.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1019,103.59.208.114,26.91962,75.78781,CCTV,DVR,Ishan Netsol Pvt. Ltd.,ISH-3932,v4.6.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1020,115.98.67.117,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-8160,v3.3.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1021,160.22.32.133,19.07283,72.88261,CCTV,DVR,SPARK TELECOMMUNICATION PRIVATE LIMITED,SPA-2705,v3.5.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1022,103.137.93.177,19.07283,72.88261,CCTV,DVR,Ecreado Network Solutions Pvt Ltd,ECR-3971,v3.4.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1023,115.244.99.88,11.65376,78.15538,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-303D,v3.5.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1024,139.167.181.203,13.00334,80.19614,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-492C,v3.4.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1025,103.163.44.233,11.65376,78.15538,CCTV,DVR,Infonet Accurate Appz India Pvt Ltd,INF-7301,v2.3.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1026,110.227.202.248,19.19704,72.96355,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",CAM-491D,v3.3.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1027,115.246.184.237,23.34316,85.3094,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9081,v2.3.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1028,103.164.188.112,28.65195,77.23149,CCTV,DVR,Excitel Broadband Private Limited,CAM-359C,v2.6.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1029,115.245.56.125,22.29941,73.20812,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2257,v3.0.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1030,182.70.114.69,19.07283,72.88261,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",BHA-8170,v4.2.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1031,59.93.58.26,14.47995,78.82346,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-807B,v2.4.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1032,202.83.54.6,9.96667,76.26667,CCTV,DVR,Asianet ISP providing broadband internet access through Cable Network,CAM-733C,v3.8.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1033,183.82.59.83,17.50427,78.54263,CCTV,DVR,ACT HYD,ACT-5129,v2.4.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1034,117.216.123.71,11.65376,78.15538,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3209,v4.1.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1035,115.247.180.34,19.1167,72.9833,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-202C,v3.0.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1036,103.167.241.72,22.77547,73.61488,CCTV,DVR,SKYNET INTERNET SERVICE,SKY-5239,v3.2.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1037,103.69.200.234,10.95771,78.08095,CCTV,DVR,WINET COMMUNIATIONS,CAM-616C,v2.0.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1038,49.205.214.32,16.50745,80.6466,CCTV,DVR,"Atria Convergence Technologies Ltd.,",ATR-1815,v2.9.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1039,59.93.130.3,26.12259,85.39055,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-6032,v3.6.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1040,115.96.64.40,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-4127,v4.1.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1041,115.244.97.193,12.00549,79.80885,CCTV,DVR,Reliance Jio Infocomm Limited,REL-4930,v2.1.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1042,27.54.181.253,21.19594,72.83023,CCTV,DVR,Ishan Netsol Pvt Ltd,ISH-9932,v2.7.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1043,116.72.235.194,19.87757,75.34226,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-8679,v4.7.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1044,115.98.67.83,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-8700,v2.9.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1045,152.52.59.90,18.95,72.8167,CCTV,DVR,BHARTI-AIRTEL,BHA-3532,v4.3.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1046,103.76.152.91,11.14968,78.5987,CCTV,DVR,AADIRA NETWORKS,CAM-213C,v3.0.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1047,103.91.168.102,20.41431,72.83236,CCTV,DVR,DEVAM CONVERGED SOLUTIONS,CAM-995C,v2.9.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1048,122.166.249.187,12.97194,77.59369,CCTV,DVR,"ABTS (Karnataka),",ABT-4761,v2.5.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1049,115.244.239.86,22.83283,74.25986,CCTV,DVR,Reliance Jio Infocomm Limited,REL-8325,v2.8.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1050,61.2.243.129,25.18254,75.83907,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-1955,v4.6.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1051,117.247.52.3,21.14631,79.08491,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-180C,v3.5.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1052,45.248.64.175,19.07283,72.88261,CCTV,DVR,SNET NETWORKS PRIVATE LIMITED,SNE-5156,v2.2.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1053,220.158.177.248,21.33348,83.61905,CCTV,DVR,Smartlink Solutions Pvt. Ltd.,SMA-9441,v2.1.17,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1054,103.250.167.27,20.61013,72.93428,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,CAM-236B,v3.5.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1055,49.205.76.170,13.0269,80.2406,CCTV,DVR,Atria Convergence Technologies pvt ltd,ATR-5014,v4.7.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1056,60.243.48.227,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-7152,v4.3.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1057,202.56.232.139,28.65195,77.23149,CCTV,DVR,"ABTS DELHI,",ABT-6671,v3.1.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1058,103.161.145.185,10.4138,76.2606,CCTV,DVR,Kccl Digital Services Private Limited,KCC-4082,v2.7.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1059,103.105.225.74,12.97194,77.59369,CCTV,DVR,Telexair Technologies Private Limited,CAM-206B,v2.6.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1060,139.167.181.63,27.47315,78.3031,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-916B,v3.1.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1061,137.97.32.9,11.04199,76.08154,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-339B,v4.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1062,59.88.206.127,13.0847,80.2675,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",CAM-800D,v3.2.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1063,103.8.118.226,11.93381,79.82979,CCTV,DVR,SMART NET INDIA PVT LTD,SMA-5043,v4.6.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1064,115.240.232.224,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-5022,v3.4.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1065,115.243.214.146,11.73379,78.95925,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9122,v3.1.5,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1066,14.139.214.34,23.25572,87.85691,CCTV,DVR,"Burdwan Medical College,Kolkata",BUR-7493,v4.7.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1067,103.91.79.20,29.31577,76.31502,CCTV,DVR,Starnet Broaband Services private limited,STA-3753,v4.5.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1068,103.158.172.133,20.5087,72.94569,CCTV,DVR,Max Computer,MAX-5168,v4.3.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1069,103.93.114.94,28.65195,77.23149,CCTV,DVR,"Dehradun Enet Solutions Pvt ltd , 180-Gen Aurora Hall Sandhu Center Dehradun",CAM-870B,v3.7.5,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1070,115.247.220.229,19.1167,72.9833,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7474,v2.2.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1071,103.70.201.97,28.55257,77.55403,CCTV,DVR,Ultranet Infotech Solution Private Limited,CAM-226C,v2.0.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1072,115.247.166.157,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-665A,v2.8.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1073,103.42.16.2,21.85531,84.00698,CCTV,DVR,Kedia Computer Service,KED-8081,v4.3.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1074,183.82.103.126,17.38405,78.45636,CCTV,DVR,ACT HYD,ACT-1374,v2.4.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1075,115.244.131.97,13.63551,79.41989,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6944,v3.3.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1076,59.93.105.58,17.68009,83.20161,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-2300,v4.4.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1077,110.172.155.233,25.31668,83.01041,CCTV,DVR,"Dehradun,Uttaranchal. (Bharat)",DEH-8140,v2.3.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1078,203.101.45.43,11.93381,79.82979,CCTV,DVR,BTNL-CHN-DSL,CAM-253D,v2.9.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1079,115.247.108.138,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6228,v3.8.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1080,103.146.224.84,13.33467,74.74617,CCTV,DVR,Udupi Fastnet Private Limited,UDU-3652,v2.1.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1081,182.73.138.210,18.95,72.8167,CCTV,DVR,MSN Laboratories Pvt Ltd,CAM-120B,v3.9.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1082,103.99.186.195,28.65195,77.23149,CCTV,DVR,Weebo Networks Pvt Ltd,CAM-533A,v2.2.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1083,203.109.44.61,26.1844,91.7458,CCTV,DVR,Shreenortheast Connect And Services Pvt Ltd,SHR-1744,v2.3.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1084,103.40.202.106,30.83982,76.94065,CCTV,DVR,Ziptel IT Solutions Pvt Ltd,ZIP-4970,v2.9.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1085,115.247.63.130,26.13564,91.80069,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9439,v2.9.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1086,182.72.19.184,19.07283,72.88261,CCTV,DVR,OPTIVAL HEALTHSOLUTIONS P,OPT-8267,v2.4.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1087,122.180.30.141,26.91962,75.78781,CCTV,DVR,BHARTI Airtel Ltd.,BHA-3402,v3.5.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1088,150.129.106.48,22.47292,70.06673,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-8647,v3.1.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1089,103.25.124.10,19.07283,72.88261,CCTV,DVR,IPXO,IPX-4949,v4.1.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1090,103.159.157.107,20.41431,72.83236,CCTV,DVR,Daman I Net,CAM-108D,v4.7.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1091,150.129.172.27,21.08718,72.88153,CCTV,DVR,AIRLINK TELESERVICES PRIVATE LIMITED,AIR-3719,v3.8.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1092,103.189.134.226,13.25,74.75,CCTV,DVR,CLASSIC COMMUNICATION,CLA-5985,v4.9.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1093,103.112.12.85,26.46523,80.34975,CCTV,DVR,Jai Mata Di Telectronix Private Limited,CAM-206B,v3.5.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1094,14.99.218.185,13.08784,80.27847,CCTV,DVR,TATA TELESERVICES LTD - TATA INDICOM - CDMA DIVISION,CAM-756C,v4.3.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1095,59.94.178.83,9.58692,76.52132,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-388A,v4.6.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1096,61.2.46.76,8.17899,77.43227,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-976A,v2.7.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1097,152.52.145.58,28.65195,77.23149,CCTV,DVR,BHARTI-AIRTEL,BHA-2271,v4.8.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1098,59.96.63.188,11.04199,76.08154,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5993,v2.9.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1099,115.96.25.2,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-513D,v3.2.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1100,103.98.208.168,13.15823,80.30181,CCTV,DVR,Thamizhaga Internet Communications Private Limited,THA-2824,v4.0.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1101,117.220.9.52,32.11453,76.55681,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-9575,v4.2.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1102,115.247.174.238,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9148,v4.0.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1103,49.205.78.242,13.08784,80.27847,CCTV,DVR,"Atria Convergence Technologies Ltd.,",CAM-330A,v3.7.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1104,27.7.58.227,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-2481,v3.1.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1105,117.216.115.144,10.91667,79.83333,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-9723,v3.4.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1106,115.244.222.26,13.00334,80.19614,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-992A,v2.9.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1107,103.168.249.186,19.19704,72.96355,CCTV,DVR,Navkar Supertech Pvt Ltd,CAM-772A,v2.4.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1108,115.240.158.150,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9040,v4.4.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1109,49.205.216.238,12.97194,77.59369,CCTV,DVR,"Atria Convergence Technologies Ltd.,",ATR-1199,v3.6.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1110,110.227.191.216,28.58,77.33,CCTV,DVR,"Bharti Airtel Ltd.,224, Okhla industrial Area Phase III New Delhi",CAM-794B,v2.4.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1111,103.36.80.49,23.02579,72.58727,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-4362,v4.5.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1112,103.250.188.209,22.29161,70.79322,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,CAM-441B,v3.1.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1113,59.92.123.213,11.93381,79.82979,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-952A,v4.9.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1114,103.55.107.130,28.24737,77.06544,CCTV,DVR,SBR Telecom Pvt. Ltd,SBR-1608,v3.0.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1115,103.62.95.64,28.60922,76.97982,CCTV,DVR,skynet internet,SKY-8479,v3.2.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1116,115.97.78.54,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-4304,v4.7.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1117,59.97.206.122,28.41124,77.31316,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-638A,v4.4.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1118,103.68.11.158,18.62292,73.80696,CCTV,DVR,Teleglobal Communications Pvt Ltd,TEL-2767,v4.6.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1119,114.79.169.234,19.07283,72.88261,CCTV,DVR,D-VoiS Broadband Private Limited,CAM-388D,v2.3.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1120,103.89.41.133,19.19704,72.96355,CCTV,DVR,Intech Online Private Limited,INT-4902,v4.3.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1121,115.241.148.20,26.26841,73.00594,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2294,v4.3.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1122,219.91.211.171,18.51957,73.85535,CCTV,DVR,YOU Telecom India Pvt Ltd,YOU-3513,v4.5.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1123,103.90.47.69,22.47292,70.06673,CCTV,DVR,Vision Hi-speed Technology Pvt.ltd.,CAM-218D,v4.5.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1124,103.54.76.77,20.19718,72.75035,CCTV,DVR,JCN INTERNET PVT LTD,JCN-2096,v4.9.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1125,49.205.78.142,13.08784,80.27847,CCTV,DVR,"Atria Convergence Technologies Ltd.,",CAM-788C,v3.1.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1126,139.167.181.146,17.38405,78.45636,CCTV,DVR,Reliance Jio Infocomm Limited,REL-8777,v3.3.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1127,115.240.60.59,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-822A,v3.4.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1128,110.227.196.84,25.59408,85.13563,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",BHA-7650,v2.1.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1129,115.240.55.227,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6104,v2.3.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1130,137.97.0.141,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9347,v2.6.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1131,203.145.188.238,13.08784,80.27847,CCTV,DVR,NIIT,NII-2189,v3.3.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1132,61.2.46.112,8.17899,77.43227,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-539B,v4.3.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1133,150.107.193.75,23.02579,72.58727,CCTV,DVR,MICROSENSE,MIC-9599,v2.1.16,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1134,43.242.209.89,19.07283,72.88261,CCTV,DVR,MACH1 Broadband,CAM-548A,v4.8.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1135,115.245.137.212,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2333,v2.9.14,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1136,123.201.19.153,22.29161,70.79322,CCTV,DVR,YOU Telecom India Pvt Ltd,YOU-6705,v2.1.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1137,103.25.124.159,19.07283,72.88261,CCTV,DVR,IPXO,IPX-7738,v2.7.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1138,103.255.38.58,19.87757,75.34226,CCTV,DVR,Balaji Internet,CAM-476A,v2.2.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1139,115.245.43.201,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-635C,v4.9.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1140,45.250.227.242,18.51957,73.85535,CCTV,DVR,SPACE VISION DIGITAL NETWORK PVT. LTD.,SPA-8238,v4.2.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1141,115.247.168.103,19.1167,72.9833,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-861A,v3.5.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1142,117.213.202.138,16.81467,81.52717,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3591,v4.9.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1143,103.62.238.242,28.55257,77.55403,CCTV,DVR,Fusionnet Web Services Private Limited,CAM-845B,v3.7.5,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1144,103.90.156.73,16.50745,80.6466,CCTV,DVR,Myguru Online India Pvt Ltd,MYG-3093,v2.6.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1145,115.240.38.81,23.68333,86.98333,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-938D,v2.7.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1146,202.47.118.121,21.19594,72.83023,CCTV,DVR,R. K. INFRATEL LIMITED,CAM-360B,v3.3.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1147,117.247.142.167,21.49266,86.93348,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-9337,v4.5.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1148,103.159.157.7,20.41431,72.83236,CCTV,DVR,Daman I Net,CAM-482D,v3.4.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1149,117.220.9.156,32.11453,76.55681,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8806,v4.9.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1150,27.109.22.117,23.21667,72.68333,CCTV,DVR,Blazenet Pvt Ltd,BLA-3417,v3.4.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1151,115.244.162.68,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-312D,v4.8.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1152,59.92.68.219,8.38286,77.61221,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8348,v2.3.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1153,59.92.71.195,9.68444,76.33558,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5278,v3.7.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1154,182.75.120.75,29.30883,78.51083,CCTV,DVR,DHAMPUR SUGAR MILLS LTDAY,DHA-6349,v3.6.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1155,103.74.239.235,19.03227,73.04276,CCTV,DVR,Intech Online Private Limited,CAM-386B,v3.8.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1156,120.72.95.254,22.29161,70.79322,CCTV,DVR,BLAZENET PVT. LTD,BLA-9236,v3.9.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1157,116.193.137.69,22.57688,88.31857,CCTV,DVR,Alliance Broadband Services Pvt. Ltd.,ALL-9287,v4.3.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1158,61.2.45.58,9.15595,76.73192,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-6196,v4.9.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1159,182.71.94.127,22.56263,88.36304,CCTV,DVR,Bharti Airtel Limited,BHA-2382,v4.9.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1160,183.82.146.38,17.38405,78.45636,CCTV,DVR,ACT HYD,ACT-7380,v2.7.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1161,139.5.101.117,20.94237,72.92467,CCTV,DVR,Quest Consultancy Pvt Ltd,QUE-1498,v3.6.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1162,103.171.188.241,22.96585,76.05526,CCTV,DVR,MAHABAL NET SERVICE PROVIDER PRIVATE LIMITED,MAH-4862,v4.2.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1163,116.74.4.26,28.55257,77.55403,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-631D,v3.6.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1164,103.98.188.213,28.60922,76.97982,CCTV,DVR,Vmo Broadband Pvt Ltd,VMO-4542,v2.2.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1165,115.99.14.86,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-7623,v3.3.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1166,117.192.42.204,12.97194,77.59369,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-886C,v2.2.13,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1167,106.51.31.120,12.97194,77.59369,CCTV,DVR,"Atria Convergence Technologies Pvt. Ltd.,",ATR-1391,v4.2.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1168,103.151.114.85,11.38016,77.89444,CCTV,DVR,Pink Broadband Service Pvt Ltd,PIN-3052,v3.1.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1169,110.172.155.235,25.31668,83.01041,CCTV,DVR,"Dehradun,Uttaranchal. (Bharat)",DEH-3244,v2.0.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1170,103.133.122.81,25.18254,75.83907,CCTV,DVR,Radinet Info Solutions Private Limited,RAD-3540,v3.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1171,103.96.236.226,22.57688,88.31857,CCTV,DVR,Mft Retails,MFT-1443,v4.2.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1172,115.240.227.252,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9041,v4.7.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1173,150.107.92.248,30.20747,74.93893,CCTV,DVR,Five network Broadband Solution Pvt Ltd,CAM-191A,v2.1.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1174,59.92.59.20,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-146C,v3.9.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1175,117.247.112.187,17.24767,80.14368,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-189D,v2.9.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1176,59.98.7.142,22.80278,86.18545,CCTV,DVR,NIB (National Internet Backbone),CAM-911B,v2.4.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1177,27.107.209.195,19.07283,72.88261,CCTV,DVR,Tata Teleservices Limited -GSM Division,CAM-821C,v3.8.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1178,61.2.137.134,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-677C,v2.9.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1179,115.247.192.71,19.1167,72.9833,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2210,v2.9.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1180,103.25.124.153,19.07283,72.88261,CCTV,DVR,IPXO,IPX-9701,v3.7.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1181,59.92.68.30,8.72742,77.6838,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8717,v2.4.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1182,116.74.69.9,20.28333,73.01667,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-7174,v2.6.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1183,14.195.78.163,23.02579,72.58727,CCTV,DVR,Tata Teleservices Limited -GSM Division,TAT-6755,v2.7.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1184,117.198.97.106,12.97194,77.59369,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-4902,v3.1.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1185,103.68.86.218,22.16917,71.66671,CCTV,DVR,SKY DIGITAL,SKY-5300,v3.5.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1186,60.254.62.53,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-4043,v2.5.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1187,61.246.208.82,12.97194,77.59369,CCTV,DVR,Bharti Broadband networks Limited,BHA-4307,v4.7.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1188,115.245.138.137,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-4904,v2.9.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1189,115.98.67.86,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-441A,v4.0.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1190,116.72.105.242,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-366C,v2.0.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1191,115.240.230.75,13.00334,80.19614,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9246,v4.1.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1192,61.95.216.38,19.07283,72.88261,CCTV,DVR,Bharti Airtel Ltd.,BHA-5144,v2.3.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1193,45.64.196.234,19.07283,72.88261,CCTV,DVR,Arya Enterprise,CAM-581B,v3.1.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1194,103.57.245.178,22.60291,88.27751,CCTV,DVR,INDINET SERVICE PRIVATE LIMITED,CAM-686C,v2.0.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1195,114.79.148.98,19.07283,72.88261,CCTV,DVR,D-VoiS Broadband Private Limited,CAM-578A,v4.7.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1196,115.99.14.64,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-359A,v2.7.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1197,59.98.151.186,27.56246,76.625,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-281C,v4.9.17,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1198,103.157.104.129,10.4138,76.2606,CCTV,DVR,Kerala Vision Broad Band Private Limited,KER-8745,v4.4.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1199,182.74.215.70,19.07283,72.88261,CCTV,DVR,BHARTI-AIRTEL,CAM-671A,v2.2.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1200,103.187.74.251,26.83928,80.92313,CCTV,DVR,PRAJ NETWORK PVT LTD,CAM-622A,v4.8.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1201,49.205.79.90,13.08784,80.27847,CCTV,DVR,"Atria Convergence Technologies Ltd.,",CAM-750A,v3.2.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1202,182.54.148.252,19.07283,72.88261,CCTV,DVR,Net 4 U Service,CAM-252D,v2.1.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1203,115.244.188.150,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-5006,v4.9.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1204,59.144.167.179,25.71702,81.51396,CCTV,DVR,"ABTS DELHI,",CAM-803D,v2.1.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1205,115.99.159.87,12.97194,77.59369,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-9513,v3.2.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1206,115.240.55.96,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-1451,v3.0.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1207,115.240.233.81,11.00555,76.96612,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-185A,v2.0.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1208,115.247.62.175,26.13564,91.80069,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2541,v4.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1209,59.92.237.7,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5282,v2.3.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1210,27.7.58.62,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-5193,v4.8.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1211,122.252.246.203,12.9184,79.13255,CCTV,DVR,Railwire Madurai,CAM-927D,v2.0.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1212,117.248.105.154,19.95076,79.29523,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3121,v2.8.5,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1213,137.97.30.178,24.48012,72.78186,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-639D,v4.5.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1214,61.95.214.249,22.56263,88.36304,CCTV,DVR,Bharti Airtel Ltd.,BHA-2077,v3.8.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1215,182.72.138.38,13.08784,80.27847,CCTV,DVR,BHARTI-AIRTEL,BHA-5393,v2.4.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1216,59.90.226.7,18.95,72.8167,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-6920,v3.7.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1217,59.94.176.98,9.96667,76.26667,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-287C,v2.3.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1218,59.95.97.173,23.25469,77.40289,CCTV,DVR,NIB (National Internet Backbone),NIB-7643,v2.5.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1219,59.145.201.86,20.27241,85.83385,CCTV,DVR,XAVIER INSTITUTE OF MANAGEMENT BHUBANESWAR,CAM-907C,v4.7.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1220,59.92.62.153,8.76735,78.13425,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3434,v2.3.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1221,27.7.57.60,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-3816,v2.6.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1222,103.156.171.99,10.38128,78.82141,CCTV,DVR,Sri Vari Network Private Limited,SRI-2418,v3.7.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1223,122.176.154.167,28.4601,77.02635,CCTV,DVR,BHARTI TELENET LTD. NEW DELHI,CAM-598B,v2.7.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1224,182.74.5.163,28.65195,77.23149,CCTV,DVR,SHREE AGGARSAINNORTH EX WELFARE SOCIETY,SHR-2151,v3.1.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1225,115.244.18.113,18.62292,73.80696,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7566,v2.0.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1226,115.240.250.108,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-424D,v2.3.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1227,115.99.14.18,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-2259,v4.8.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1228,182.74.215.76,19.07283,72.88261,CCTV,DVR,BHARTI-AIRTEL,CAM-438A,v4.6.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1229,103.95.166.88,28.41124,77.31316,CCTV,DVR,MNR Broadband Services Pvt. Ltd.,CAM-745B,v3.9.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1230,210.18.182.14,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-206D,v2.8.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1231,115.240.228.147,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6733,v4.9.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1232,59.92.106.192,9.58509,77.95787,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-1291,v3.1.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1233,115.240.61.29,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7174,v2.4.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1234,49.207.4.40,17.49313,78.30196,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-7502,v4.2.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1235,59.98.36.190,11.93975,79.49244,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8427,v4.0.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1236,115.240.248.9,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3838,v4.5.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1237,103.54.31.104,27.88832,76.28108,CCTV,DVR,Sonic Wireless Technologies,SON-4980,v4.3.14,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1238,115.247.46.154,17.73308,83.31622,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-763D,v3.0.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1239,59.93.58.143,14.47995,78.82346,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-4517,v2.9.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1240,106.0.39.120,15.82385,80.35219,CCTV,DVR,CtrlS,CAM-996C,v3.4.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1241,103.83.155.56,20.37175,72.90493,CCTV,DVR,Pinaq Consultancy,CAM-355A,v2.2.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1242,120.138.5.144,20.37175,72.90493,CCTV,DVR,Asia Pacific Network Information Centre,CAM-195A,v2.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1243,203.194.103.115,19.07283,72.88261,CCTV,DVR,BROADBAND INTERNET SERVICE PROVIDER,CAM-698C,v4.3.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1244,117.203.103.83,17.50427,78.54263,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-181D,v2.3.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1245,182.72.102.14,28.65195,77.23149,CCTV,DVR,BHARTI AIRTEL LIMITED - TELEMEDIA,BHA-1260,v2.1.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1246,45.248.65.34,19.07283,72.88261,CCTV,DVR,SNET NETWORKS PRIVATE LIMITED,SNE-8688,v2.3.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1247,115.240.56.164,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7990,v3.6.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1248,115.242.38.63,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-359C,v4.0.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1249,115.98.67.103,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-1049,v2.0.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1250,103.47.16.134,28.66535,77.43915,CCTV,DVR,Home Broadband Services LLP,HOM-1048,v3.8.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1251,115.240.59.112,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-981D,v3.7.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1252,115.240.250.60,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3589,v4.8.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1253,103.99.148.15,11.00555,76.96612,CCTV,DVR,Skylink Fibernet Private Limited,SKY-8643,v3.8.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1254,103.134.44.223,29.94791,78.16025,CCTV,DVR,Countrylink Communiction Pvt Ltd,CAM-970D,v4.9.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1255,114.143.113.250,19.03227,73.04276,CCTV,DVR,Tata Teleservices Maharashtra Ltd,CAM-860C,v2.3.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1256,103.98.192.145,12.51167,79.88485,CCTV,DVR,EVERGREEN NETWORKS,CAM-501A,v3.5.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1257,103.134.10.95,21.63236,72.99001,CCTV,DVR,Greenworld Netcast Private Limited,GRE-2023,v2.3.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1258,115.240.60.149,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2124,v2.2.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1259,14.143.115.107,12.97194,77.59369,CCTV,DVR,Internet Service Provider,CAM-592C,v2.4.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1260,103.80.249.148,26.1844,91.7458,CCTV,DVR,SHASS INFORMATION & QUALITY ENGINEERING SERVICES PVT LTD,CAM-503A,v2.4.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1261,61.0.42.43,22.05697,78.93958,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-147A,v2.0.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1262,139.167.43.170,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-1899,v3.8.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1263,103.93.201.239,24.79686,85.00385,CCTV,DVR,Siddiqui Global Services Pvt. Ltd.,CAM-738C,v2.3.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1264,115.247.170.164,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6503,v2.0.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1265,59.99.243.81,23.34316,85.3094,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-103A,v3.3.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1266,103.157.3.10,21.19594,72.83023,CCTV,DVR,Trishakti Electronics,CAM-512C,v4.6.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1267,122.165.188.252,13.08784,80.27847,CCTV,DVR,"ABTS Tamilnadu,",ABT-4340,v2.8.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1268,103.6.133.155,27.88145,78.07464,CCTV,DVR,Rida Communication Private Limited,RID-1825,v2.9.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1269,49.204.146.51,28.65195,77.23149,CCTV,DVR,Beam Telecom Pvt Ltd,CAM-632B,v2.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1270,61.1.113.108,12.97194,77.59369,CCTV,DVR,National Internet Backbone,CAM-328C,v2.1.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1271,59.98.167.201,28.44062,74.491,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5018,v3.4.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1272,122.170.6.80,19.07283,72.88261,CCTV,DVR,ABTS-MUMBAI,CAM-230C,v2.8.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1273,103.89.234.51,12.91723,74.85603,CCTV,DVR,Deenet Services Pvt Ltd,DEE-3711,v4.1.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1274,60.254.61.223,19.87757,75.34226,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-331C,v4.5.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1275,103.56.197.235,21.14631,79.08491,CCTV,DVR,ORANGEINFOCOM-IN-IN,CAM-241A,v4.4.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1276,116.193.137.14,22.56263,88.36304,CCTV,DVR,Alliance Broadband Services Pvt. Ltd.,ALL-7217,v2.4.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1277,115.240.36.234,22.7307,88.25764,CCTV,DVR,Reliance Jio Infocomm Limited,REL-4635,v2.4.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1278,49.206.26.106,12.97194,77.59369,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-9759,v2.5.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1279,103.48.180.245,8.76735,78.13425,CCTV,DVR,Niss Internet services private limited,NIS-2206,v4.9.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1280,115.247.44.9,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6531,v4.9.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1281,115.244.160.248,19.1167,72.9833,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-484B,v3.5.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1282,103.68.38.68,18.51957,73.85535,CCTV,DVR,Proline Datatech Services Pvt. Ltd.,PRO-6711,v2.9.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1283,115.244.73.188,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-8560,v3.8.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1284,59.93.110.144,16.50745,80.6466,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-2958,v4.5.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1285,116.73.103.11,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-9283,v2.6.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1286,103.5.104.83,20.28333,73.01667,CCTV,DVR,DIGITAL NETWORK SOLUTION,DIG-1324,v2.1.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1287,59.88.200.108,13.0847,80.2675,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-2331,v2.7.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1288,115.244.73.96,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3030,v2.5.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1289,103.24.189.94,22.55,88.3833,CCTV,DVR,INDINET SERVICE PRIVATE LIMITED,IND-6306,v3.6.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1290,115.240.232.61,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-731C,v3.4.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1291,61.0.43.121,19.84102,75.88636,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-6871,v3.3.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1292,61.2.137.99,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-408C,v4.9.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1293,59.94.28.183,22.56263,88.36304,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5766,v3.7.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1294,115.241.223.110,17.68009,83.20161,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6633,v2.4.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1295,27.4.72.143,12.97194,77.59369,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-8273,v3.3.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1296,115.240.56.161,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-762A,v2.6.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1297,61.2.213.125,9.58692,76.52132,CCTV,DVR,"BSNL GSM North Zone, O/o Sr GM (CMTS), NC, Chandigarh",BSN-9288,v3.3.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1298,59.98.36.59,11.93975,79.49244,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3418,v4.3.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1299,112.196.50.211,30.67995,76.72211,CCTV,DVR,Chandigarh,CHA-8198,v3.5.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1300,115.240.157.140,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-445B,v2.1.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1301,103.46.235.61,16.54078,81.52322,CCTV,DVR,APPLE BROADBAND SERVICES PVT. LTD,APP-1503,v4.9.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1302,182.54.148.132,19.07283,72.88261,CCTV,DVR,Net 4 U Service,CAM-164D,v4.2.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1303,103.82.185.98,9.96667,76.26667,CCTV,DVR,Kings Broadband Pvt Ltd,KIN-1500,v3.7.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1304,103.59.213.128,19.19704,72.96355,CCTV,DVR,Intech Online Private Limited,INT-5387,v3.2.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1305,61.0.91.23,8.17899,77.43227,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-2556,v4.9.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1306,49.205.77.100,13.08784,80.27847,CCTV,DVR,"Atria Convergence Technologies Ltd.,",CAM-911A,v2.5.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1307,115.240.236.87,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-734D,v4.9.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1308,103.80.168.101,19.65347,73.14811,CCTV,DVR,COMNET ONLINE PRIVATE LIMITED,COM-7381,v3.9.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1309,120.63.180.15,19.07283,72.88261,CCTV,DVR,Mahanagar Telephone Nigam Limited,CAM-238C,v3.1.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1310,115.245.100.222,22.60291,88.27751,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2076,v4.5.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1311,115.244.222.146,10.36896,77.98036,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-168D,v2.6.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1312,61.0.40.89,16.85438,74.56417,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-481B,v4.6.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1313,103.44.14.186,16.24253,80.63982,CCTV,DVR,SDN TELECOM PVT LTD,CAM-229C,v3.0.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1314,150.129.151.154,22.29161,70.79322,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-9329,v3.7.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1315,115.247.110.254,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6767,v4.2.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1316,14.96.98.25,28.55257,77.55403,CCTV,DVR,TATA TELESERVICES LTD - TATA INDICOM - CDMA DIVISION,TAT-7807,v2.4.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1317,103.96.220.170,23.25469,77.40289,CCTV,DVR,Smartlink Solutions Pvt. Ltd.,SMA-5725,v2.5.16,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1318,117.241.72.234,11.74811,75.4929,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-4759,v4.3.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1319,115.240.35.17,26.71004,88.42851,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-851D,v4.9.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1320,139.167.181.56,27.47315,78.3031,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-599D,v4.5.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1321,103.70.201.81,28.55257,77.55403,CCTV,DVR,Ultranet Infotech Solution Private Limited,ULT-9911,v2.6.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1322,182.70.115.176,19.07283,72.88261,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",BHA-8585,v3.7.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1323,115.245.138.118,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-4532,v3.2.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1324,144.48.74.100,16.29974,80.45729,CCTV,DVR,Kumar Networks,CAM-137B,v2.9.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1325,27.0.183.215,26.83928,80.92313,CCTV,DVR,Sikka Internet Pvt. Ltd,SIK-9269,v4.7.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1326,103.78.159.137,8.17899,77.43227,CCTV,DVR,AT Broadband Pvt Ltd,AT-2355,v4.1.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1327,49.207.12.61,17.48486,78.41376,CCTV,DVR,Beam Telecom Pvt Ltd,CAM-945A,v3.9.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1328,183.82.4.90,17.38405,78.45636,CCTV,DVR,Core Infrastructure,COR-2732,v3.3.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1329,139.167.42.10,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3628,v2.3.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1330,43.248.75.113,21.14631,79.08491,CCTV,DVR,ORANGEINFOCOM-IN-IN,ORA-7508,v3.4.5,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1331,103.253.203.162,19.19704,72.96355,CCTV,DVR,Threesa  broadband Network,THR-5439,v3.6.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1332,182.71.206.211,12.97194,77.59369,CCTV,DVR,IEEMA,IEE-8564,v4.6.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1333,103.25.124.38,19.07283,72.88261,CCTV,DVR,IPXO,CAM-858C,v3.9.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1334,103.62.239.22,28.55257,77.55403,CCTV,DVR,Fusionnet Web Services Private Limited,CAM-683D,v2.4.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1335,103.70.204.186,28.91154,79.52009,CCTV,DVR,Euron Communications Pvt. Ltd.,EUR-7865,v2.8.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1336,115.245.28.29,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7692,v2.8.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1337,59.92.96.161,11.00555,76.96612,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5855,v2.7.6,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1338,60.243.48.6,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-397B,v4.8.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1339,103.91.168.61,20.41431,72.83236,CCTV,DVR,DEVAM CONVERGED SOLUTIONS,CAM-719D,v2.9.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1340,43.255.140.25,20.37175,72.90493,CCTV,DVR,Quest Consultancy Pvt Ltd,QUE-4877,v3.4.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1341,103.8.117.40,11.93381,79.82979,CCTV,DVR,SMART NET INDIA PVT LTD,SMA-9185,v4.5.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1342,115.247.109.234,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-445B,v3.6.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1343,103.215.170.154,11.65376,78.15538,CCTV,DVR,Bluwaves Internet Services India P. Ltd,BLU-8630,v3.7.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1344,103.249.120.169,20.61013,72.93428,CCTV,DVR,Quest Consultancy Pvt Ltd,QUE-5782,v2.0.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1345,117.247.72.84,23.34316,85.3094,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-9982,v3.9.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1346,103.99.148.155,11.00555,76.96612,CCTV,DVR,Skylink Fibernet Private Limited,CAM-924B,v4.2.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1347,103.95.234.43,28.21024,76.86056,CCTV,DVR,Ss Fiber Net Optical Communication Pvt. Ltd.,SS-2597,v2.5.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1348,110.227.185.33,18.51957,73.85535,CCTV,DVR,"Bharti Airtel Ltd.,224, Okhla industrial Area Phase III New Delhi",BHA-3332,v3.3.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1349,117.197.111.203,22.56263,88.36304,CCTV,DVR,NIB (National Internet Backbone),CAM-122C,v2.5.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1350,117.200.72.146,11.93975,79.49244,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5033,v2.4.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1351,115.240.233.243,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-6098,v4.4.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1352,125.23.103.46,12.97194,77.59369,CCTV,DVR,Bharti Televentures Ltd. - ABTS,BHA-1065,v2.0.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1353,115.96.25.88,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-572C,v3.9.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1354,115.247.213.118,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-821C,v4.6.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1355,115.240.232.51,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9861,v3.1.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1356,103.89.58.42,26.78817,82.71617,CCTV,DVR,Adri Infocom Pvt Ltd,CAM-784C,v3.0.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1357,115.242.35.140,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-747C,v3.3.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1358,139.5.101.58,20.94237,72.92467,CCTV,DVR,Quest Consultancy Pvt Ltd,CAM-803A,v3.9.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1359,114.79.169.204,19.07283,72.88261,CCTV,DVR,D-VoiS Broadband Private Limited,CAM-202D,v2.2.14,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1360,123.63.101.115,20.46497,85.87927,CCTV,DVR,Vodafone Idea Ltd,VOD-4960,v3.3.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1361,115.240.233.151,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-474D,v4.3.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1362,139.167.155.120,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-238B,v2.9.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1363,106.0.36.40,15.82887,78.03602,CCTV,DVR,CtrlS,CAM-972C,v4.9.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1364,113.20.17.46,23.02579,72.58727,CCTV,DVR,GTPL Broadband Pvt. Ltd.,GTP-1042,v2.0.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1365,106.51.78.54,12.97194,77.59369,CCTV,DVR,"Atria Convergence Technologies Pvt. Ltd.,",ATR-2114,v4.9.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1366,103.132.148.29,18.51957,73.85535,CCTV,DVR,Pune Teleinfra Pvt Ltd,CAM-965B,v4.5.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1367,136.233.112.217,34.08565,74.80555,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-872B,v4.8.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1368,59.94.30.37,22.56263,88.36304,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-317B,v4.3.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1369,115.243.81.145,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-684A,v3.9.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1370,59.97.205.57,28.66535,77.43915,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5863,v2.9.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1371,14.140.201.134,28.65195,77.23149,CCTV,DVR,Internet Service Provider,CAM-821B,v2.7.3,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1372,103.160.24.161,28.65195,77.23149,CCTV,DVR,Asia Pacific Network Information Centre,ASI-8402,v3.2.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1373,49.204.235.221,11.00555,76.96612,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-9577,v4.1.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1374,117.196.245.51,17.07701,82.13836,CCTV,DVR,NIB (National Internet Backbone),NIB-1438,v4.8.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1375,60.243.48.106,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-785C,v4.5.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1376,59.98.36.101,12.1277,78.15794,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-107D,v2.9.13,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1377,203.101.74.219,28.4601,77.02635,CCTV,DVR,Bharti Broadband networks Limited,CAM-453D,v4.3.19,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1378,49.204.91.206,12.97194,77.59369,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-9169,v3.1.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1379,115.244.204.198,22.71792,75.8333,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-310A,v4.3.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1380,115.245.153.210,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,REL-8722,v3.5.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1381,115.240.252.73,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3366,v4.2.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1382,59.90.12.110,12.73647,77.83264,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-7094,v3.7.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1383,103.249.26.175,21.12297,73.11151,CCTV,DVR,Smartlink Solutions Pvt. Ltd.,SMA-7297,v3.4.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1384,59.93.110.6,16.50745,80.6466,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-905B,v4.3.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1385,115.96.51.168,21.19594,72.83023,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,CAM-313C,v3.1.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1386,115.245.179.82,14.44992,79.98697,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-412D,v2.0.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1387,115.244.112.16,19.99727,73.79096,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3690,v2.5.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1388,59.90.31.78,12.29791,76.63925,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-2030,v4.4.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1389,115.244.97.253,12.00549,79.80885,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-347D,v4.8.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1390,115.247.180.10,22.56263,88.36304,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2688,v2.0.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1391,103.70.176.60,27.89196,77.36744,CCTV,DVR,BHR BROADBAND,BHR-5048,v2.8.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1392,103.216.235.94,15.59154,73.80898,CCTV,DVR,starlings wireless communications pvt ltd,CAM-745C,v2.9.17,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1393,203.134.210.172,30.33625,76.3922,CCTV,DVR,Chandigarh,CHA-9987,v2.3.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1394,27.109.12.66,23.02579,72.58727,CCTV,DVR,Blazenet Pvt Ltd,BLA-5806,v3.9.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1395,103.165.87.101,23.16903,72.82161,CCTV,DVR,Param Technologies,PAR-2231,v4.0.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1396,103.158.231.69,25.83242,72.24,CCTV,DVR,A2J Network Pvt Ltd,CAM-869C,v3.0.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1397,115.240.52.4,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-1542,v2.9.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1398,115.240.228.190,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-452A,v2.1.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1399,103.163.17.213,28.21024,76.86056,CCTV,DVR,Bhiwadi Online Private Limited,BHI-5471,v3.3.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1400,115.240.236.74,19.07283,72.88261,CCTV,DVR,Reliance Jio Infocomm Limited,REL-1741,v2.5.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1401,61.2.131.91,10.8155,78.69651,CCTV,DVR,Quadgen WiFi Project C/O Addl GM P3 Bangalore,QUA-1604,v3.7.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1402,49.207.248.101,12.97194,77.59369,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-3716,v3.8.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1403,103.116.147.141,20.41431,72.83236,CCTV,DVR,Priveka Web Services Private Limited,CAM-507D,v3.6.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1404,103.136.172.128,19.07283,72.88261,CCTV,DVR,Ocean Leasedline Wala Pvt Ltd,OCE-4089,v3.9.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1405,115.247.63.129,26.13564,91.80069,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-965D,v3.1.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1406,103.156.171.123,10.38128,78.82141,CCTV,DVR,Sri Vari Network Private Limited,SRI-9823,v3.2.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1407,183.82.8.58,17.50427,78.54263,CCTV,DVR,Core Infrastructure,CAM-355B,v3.6.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1408,103.250.160.136,23.02579,72.58727,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-3115,v4.3.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1409,115.240.244.155,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-375C,v4.1.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1410,150.129.31.73,19.45591,72.81136,CCTV,DVR,DNA INFOTEL PRIVATE LIMITED,CAM-293C,v3.1.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1411,203.145.188.55,19.07283,72.88261,CCTV,DVR,NTT DATA GLOBAL DELIVERY SERVICES LIMITED,CAM-122B,v2.1.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1412,103.99.186.169,28.65195,77.23149,CCTV,DVR,Weebo Networks Pvt Ltd,WEE-3696,v2.6.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1413,182.71.196.198,28.54978,77.26512,CCTV,DVR,APPEJAY EDUCATION SOCIETY,APP-3902,v3.8.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1414,103.78.237.34,8.17899,77.43227,CCTV,DVR,Johnson Telemarketers (P) LTD,CAM-101B,v4.7.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1415,103.224.218.215,18.2989,83.89751,CCTV,DVR,KLICKZONE BROADBAND AND COMMUNICATIONS PRIVATE LIMITED,KLI-3255,v2.7.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1416,125.21.141.210,22.56263,88.36304,CCTV,DVR,Bharti Televentures Ltd. - ABTS,CAM-811C,v4.1.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1417,183.82.5.17,17.38405,78.45636,CCTV,DVR,Core Infrastructure,COR-4945,v2.5.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1418,61.2.140.248,11.86752,75.35763,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-629C,v3.5.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1419,116.193.133.180,22.56263,88.36304,CCTV,DVR,Alliance Broadband Services Pvt. Ltd.,CAM-703D,v3.9.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1420,115.240.55.121,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-522A,v2.9.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1421,115.247.239.118,18.51957,73.85535,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3874,v3.5.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1422,103.5.104.39,20.28333,73.01667,CCTV,DVR,DIGITAL NETWORK SOLUTION,CAM-191B,v4.4.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1423,115.240.63.1,22.06046,88.10975,CCTV,DVR,Reliance Jio Infocomm Limited,REL-9597,v2.7.12,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1424,150.129.105.98,22.29941,73.20812,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-2256,v2.2.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1425,61.2.46.159,8.17899,77.43227,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-132C,v3.6.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1426,203.101.43.180,13.08784,80.27847,CCTV,DVR,BTNL-CHN-DSL,BTN-1926,v3.9.0,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1427,61.2.140.253,11.86752,75.35763,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-6148,v3.4.18,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1428,49.205.178.236,28.65195,77.23149,CCTV,DVR,ACTFIBERNET-Delhi,ACT-1589,v2.4.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1429,117.198.96.62,12.97194,77.59369,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8110,v2.8.17,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1430,203.109.44.84,26.1844,91.7458,CCTV,DVR,Shreenortheast Connect And Services Pvt Ltd,SHR-3812,v4.6.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1431,203.123.47.102,19.07283,72.88261,CCTV,DVR,Shyam Spectra Pvt Ltd,SHY-6719,v4.9.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1432,114.79.161.243,19.07283,72.88261,CCTV,DVR,D-VoiS Broadband Private Limited,D-V-4460,v3.6.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1433,115.244.112.230,19.99727,73.79096,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-503A,v4.7.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1434,115.247.237.16,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-5414,v2.3.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1435,103.160.166.37,18.62292,73.80696,CCTV,DVR,Skycom Infotech,SKY-4546,v3.7.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1436,103.251.216.127,23.02579,72.58727,CCTV,DVR,Gtpl Broadband Pvt. Ltd.,GTP-3609,v4.9.14,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1437,116.193.139.252,22.56263,88.36304,CCTV,DVR,Alliance Broadband Services Pvt. Ltd.,CAM-200A,v3.5.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1438,59.92.106.21,9.58509,77.95787,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-1011,v3.8.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1439,59.93.212.30,21.63236,72.99001,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-1263,v3.0.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1440,103.162.217.170,27.88145,78.07464,CCTV,DVR,Ashoka Netsol Private Limited,ASH-3997,v3.4.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1441,103.46.235.99,16.54078,81.52322,CCTV,DVR,APPLE BROADBAND SERVICES PVT. LTD,CAM-520D,v2.5.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1442,59.88.206.190,13.0847,80.2675,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-3060,v3.1.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1443,202.142.95.254,22.94849,88.01954,CCTV,DVR,INDINET SERVICE PRIVATE LIMITED,IND-3902,v2.3.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1444,103.53.72.43,22.50321,73.47242,CCTV,DVR,Ishan Netsol Pvt Ltd,ISH-8768,v2.7.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1445,49.206.201.95,12.96796,80.15025,CCTV,DVR,ACT Hyderabad,ACT-7148,v4.7.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1446,115.244.122.25,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,REL-3221,v3.1.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1447,114.79.133.177,19.07283,72.88261,CCTV,DVR,D-VoiS Broadband Private Limited,D-V-9372,v4.8.3,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1448,45.248.173.212,28.65195,77.23149,CCTV,DVR,Shree Padma Technology,SHR-8774,v2.1.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1449,115.240.246.99,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,REL-7403,v2.3.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1450,49.205.168.138,16.50745,80.6466,CCTV,DVR,ACT-Vjw,ACT-3870,v2.8.15,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1451,103.83.133.36,28.41124,77.31316,CCTV,DVR,PRECIOUS IT SERVICES,CAM-224A,v4.1.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1452,115.240.4.11,22.60291,88.27751,CCTV,DVR,Reliance Jio Infocomm Limited,REL-1083,v4.1.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1453,150.107.192.112,22.71792,75.8333,CCTV,DVR,MICROSENSE,MIC-2381,v3.7.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1454,103.79.11.181,23.02579,72.58727,CCTV,DVR,Kalpavruksha Communication Services Pvt.ltd,CAM-199B,v4.1.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1455,117.218.3.82,22.56263,88.36304,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-3174,v2.2.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1456,115.98.67.171,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-7186,v3.1.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1457,182.70.241.168,22.71792,75.8333,CCTV,DVR,"Bharti Airtel Ltd, 1 Malviya Nagar Bhopal Madhya Pradesh 462003",BHA-8644,v3.8.14,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1458,115.240.252.62,10.78523,79.13909,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-579C,v2.0.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1459,103.87.89.227,22.22496,84.86414,CCTV,DVR,AIRMAX,AIR-9069,v3.2.16,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1460,122.180.154.3,28.41124,77.31316,CCTV,DVR,BHARTI Airtel Ltd.,CAM-794B,v3.7.2,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1461,27.0.183.150,26.83928,80.92313,CCTV,DVR,Sikka Internet Pvt. Ltd,CAM-328C,v4.2.9,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1462,59.92.105.32,12.83515,79.70006,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-508D,v3.8.5,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1463,59.92.104.21,12.83515,79.70006,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-9860,v2.3.7,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1464,110.227.205.129,19.07283,72.88261,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",CAM-233B,v2.1.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1465,103.96.43.222,18.51957,73.85535,CCTV,DVR,Limerick Technologies Pvt. Ltd.,CAM-201C,v3.3.8,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1466,59.92.236.248,13.08784,80.27847,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-5638,v4.2.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1467,103.183.47.101,11.93381,79.82979,CCTV,DVR,MRRIDSYS TECHNOLOGIES PRIVATE LIMITED,MRR-4725,v4.1.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1468,182.73.79.227,19.07283,72.88261,CCTV,DVR,GALENTIC PHARMA INDIA PVT,GAL-8756,v2.2.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1469,182.71.21.66,13.08784,80.27847,CCTV,DVR,AKBAR TRAVELS OF INDIA PRIVATE LIMITED,AKB-1268,v2.0.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1470,123.63.194.137,22.88333,87.78333,CCTV,DVR,Vodafone Idea Ltd,VOD-7318,v4.3.18,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1471,103.158.40.92,21.96074,70.80255,CCTV,DVR,Net Hub,CAM-248D,v3.9.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1472,124.123.2.210,13.08784,80.27847,CCTV,DVR,"Atria Convergence Technologies Ltd.,",CAM-736D,v3.7.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1473,115.247.110.122,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-385A,v4.3.10,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1474,49.204.126.225,13.08784,80.27847,CCTV,DVR,Beam Telecom Pvt Ltd,BEA-6343,v3.6.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1475,59.144.61.222,19.07283,72.88261,CCTV,DVR,OPTIVAL HEALTHSOLUTIONS P,OPT-7031,v4.6.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1476,60.243.50.241,13.08784,80.27847,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-7237,v3.6.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1477,223.230.104.184,16.96036,82.23809,CCTV,DVR,"Bharti Airtel Limited, Opp Metro Mall, Uppal Industrial Area, Uppal, Hyderabad, AP",BHA-2092,v4.8.19,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1478,103.30.224.206,23.08333,70.13333,CCTV,DVR,Kutch Telelink Private Limited,KUT-9924,v3.7.7,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1479,125.21.104.230,13.08784,80.27847,CCTV,DVR,Bharti Televentures Ltd. - ABTS,BHA-5979,v3.7.1,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1480,110.227.196.81,25.59408,85.13563,CCTV,DVR,"Bharti Airtel Services Limited, 6th floor , Interface Building No 7, Link Road, Mumbai Maharastra-400064",BHA-9936,v4.0.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1481,103.162.74.7,21.0963,77.0588,CCTV,DVR,Antarjal It Communication Pvt. Ltd.,ANT-6153,v3.4.10,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1482,115.245.103.230,22.60291,88.27751,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-906B,v3.4.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1483,203.145.171.125,28.55257,77.55403,CCTV,DVR,"Bharti Airtel Ltd.,224, Okhla industrial Area Phase III New Delhi",CAM-582A,v3.7.11,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1484,59.90.67.231,29.28351,79.351,CCTV,DVR,"O/o DGM BB, NOC BSNL Bangalore",O/O-3458,v3.8.20,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1485,125.21.60.42,19.07283,72.88261,CCTV,DVR,Bharti Televentures Limited A/c ABTS MP,BHA-2188,v2.7.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1486,117.192.45.13,12.97194,77.59369,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",CAM-364D,v2.7.1,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1487,203.212.200.195,19.07283,72.88261,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-8525,v4.7.20,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1488,115.244.133.99,16.50745,80.6466,CCTV,DVR,Reliance Jio Infocomm Limited,REL-2406,v4.8.2,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1489,115.240.233.209,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-307D,v4.1.6,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1490,115.243.80.194,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-328A,v2.4.15,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1491,182.73.173.50,18.51957,73.85535,CCTV,DVR,BHARTI-AIRTEL,BHA-5981,v2.8.12,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1492,125.21.214.228,18.76059,73.86351,CCTV,DVR,BHARTI INFOTEL LTD.,CAM-578C,v3.9.9,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1493,103.112.12.110,26.46523,80.34975,CCTV,DVR,Jai Mata Di Telectronix Private Limited,JAI-3408,v3.9.11,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1494,59.95.99.31,18.51957,73.85535,CCTV,DVR,NIB (National Internet Backbone),CAM-781A,v3.2.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1495,115.112.70.82,12.96763,79.94197,CCTV,DVR,Internet Service Provider,INT-4773,v2.2.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1496,120.72.91.2,23.02579,72.58727,CCTV,DVR,BLAZENET PVT. LTD,BLA-1316,v4.0.13,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1497,59.93.110.39,16.50745,80.6466,CCTV,DVR,"Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore",BRO-8163,v4.7.8,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan
+1498,116.74.69.85,20.28333,73.01667,CCTV,DVR,HATHWAY CABLE AND DATACOM LIMITED,HAT-9454,v2.8.0,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,default,FALSE,0,0,up_to_date,shodan
+1499,115.247.110.174,12.97194,77.59369,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-184C,v4.6.4,Embedded Linux,IN,1,554,RTSP,1,TRUE,TRUE,changed,FALSE,0,0,up_to_date,shodan
+1500,115.245.23.15,13.08784,80.27847,CCTV,DVR,Reliance Jio Infocomm Limited,CAM-455B,v4.1.4,Embedded Linux,IN,1,554,RTSP,0,TRUE,TRUE,unknown,FALSE,0,0,up_to_date,shodan

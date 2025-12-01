@@ -1,0 +1,25 @@
+{
+  "devices": [
+    {
+      "ip": "192.168.1.10",
+      "ports": [80, 554],
+      "model": "Hikvision DS-2CD2043",
+      "firmware": "V5.5.0",
+      "location": "Main Entrance"
+    },
+    {
+      "ip": "192.168.1.11",
+      "ports": [80],
+      "model": "Dahua IPC-HFW1230",
+      "firmware": "V2.460",
+      "location": "Lobby"
+    },
+    {
+      "ip": "192.168.1.12",
+      "ports": [80, 8000, 554],
+      "model": "CP Plus CP-E21A",
+      "firmware": "V3.2.1",
+      "location": "Parking Lot"
+    }
+  ]
+}

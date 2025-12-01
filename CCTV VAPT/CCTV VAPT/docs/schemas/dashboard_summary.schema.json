@@ -1,0 +1,30 @@
+{
+  "$id": "dashboard_summary.schema.json",
+  "type": "object",
+  "properties": {
+    "total_devices": { "type": "integer" },
+    "vulnerable_devices": { "type": "integer" },
+    "critical_findings": { "type": "integer" },
+    "open_ports": { "type": "integer" },
+    "breach_probability_avg": { "type": "number" },
+    "last_updated": { "type": "string", "format": "date-time" },
+    "severity_breakdown": {
+      "type": "object",
+      "additionalProperties": { "type": "integer" }
+    },
+    "vulnerabilities": {
+      "type": "array",
+      "items": { "$ref": "vulnerability.schema.json" }
+    }
+  },
+  "required": [
+    "total_devices",
+    "vulnerable_devices",
+    "critical_findings",
+    "open_ports",
+    "breach_probability_avg"
+  ]
+}
+
+
+

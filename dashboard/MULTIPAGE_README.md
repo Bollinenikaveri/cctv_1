@@ -1,0 +1,285 @@
+# CCTV VAPT Platform - Multi-Page UI
+
+## 🎨 New UI Structure
+
+The platform has been redesigned into a clean, multi-page application with dedicated pages for each feature area.
+
+## 📁 Page Structure
+
+```
+dashboard/
+├── app_home.py                    # Main landing page (navigation hub)
+└── pages/
+    ├── 1_📊_Dashboard.py          # Statistics & visualizations
+    ├── 2_🔍_Device_Discovery.py   # Device table with scanning
+    ├── 3_🌍_Global_Radar.py       # Full-screen map view
+    ├── 4_⏰_Scheduled_Scans.py    # Scan management
+    └── 5_⚠️_Risk_Management.py    # CVE & risk analysis
+```
+
+## 🚀 How to Run
+
+### Start Backend API
+```powershell
+cd c:\Users\kaver\Downloads\cctv_security_system\cctv_security_system
+uvicorn backend.main_api:app --reload --host 127.0.0.1 --port 8000
+```
+
+### Start Dashboard
+```powershell
+cd c:\Users\kaver\Downloads\cctv_security_system\cctv_security_system
+streamlit run dashboard/app_home.py --server.port 8501
+```
+
+## 📄 Page Details
+
+### 1. 📊 Dashboard (Home)
+**URL:** `/1_📊_Dashboard`
+
+**Features:**
+- Total devices, online/offline, vulnerable count
+- **Severity Distribution** - Donut chart with color coding
+- **Port Distribution** - Bar chart showing top 10 ports
+- **Device Vendors** - Pie chart of manufacturers
+- **Geographic Distribution** - Bar chart by country
+- **Vulnerability Trend Over Time** - Line chart with area fill
+
+**Purpose:** High-level security posture at a glance
+
+---
+
+### 2. 🔍 Device Discovery
+**URL:** `/2_🔍_Device_Discovery`
+
+**Features:**
+- **Scan Controls:** Network range, single IP, vendor search
+- **Full-width Device Table** with columns:
+  - IP Address
+  - Vendor
+  - Model
+  - Firmware
+  - Status
+  - Location (Country, City)
+  - Open Ports
+  - Severity
+- **Advanced Filters:**
+  - Search box (IP, vendor, model)
+  - Multi-select severity filter
+  - Status filter
+  - Vendor filter
+- **Bulk Actions:**
+  - Generate PDF report
+  - Export to CSV
+- **Pagination** for large datasets
+
+**Purpose:** Comprehensive device inventory and management
+
+---
+
+### 3. 🌍 Global Radar
+**URL:** `/3_🌍_Global_Radar`
+
+**Features:**
+- **Full-screen Interactive Map** (Folium)
+- **Search Parameters:**
+  - Location (country/city)
+  - Vendor dropdown
+  - Model input
+  - Port filter
+  - Severity filter
+  - Max results slider
+- **Device Markers** color-coded by severity:
+  - 🔴 Red = Critical
+  - 🟠 Orange = High
+  - 🟡 Yellow = Medium
+  - 🟢 Green = Low
+- **Popup Details:**
+  - Device name/model
+  - IP address
+  - Firmware version
+  - Open ports
+  - Risk score
+  - CVE count
+- **Device Table** below map with export
+- **Powered by Shodan API**
+
+**Purpose:** Worldwide CCTV device visualization
+
+---
+
+### 4. ⏰ Scheduled Scans
+**URL:** `/4_⏰_Scheduled_Scans`
+
+**Features:**
+
+**Tab 1: Scan History**
+- Timeline graph showing devices found over time
+- Scan count overlay (bar chart)
+- Detailed scan history table
+- Scans by type (pie chart)
+- Status distribution (bar chart)
+
+**Tab 2: Upcoming Scans**
+- List of scheduled scans
+- Next run time
+- Run now / Delete actions
+
+**Tab 3: Create Schedule**
+- Schedule name
+- Scan type selection
+- Target configuration
+- Frequency (hourly, daily, weekly, monthly)
+- Start time picker
+- CVE lookup toggle
+- Email notifications
+- Max duration slider
+
+**Purpose:** Automated scanning workflow management
+
+---
+
+### 5. ⚠️ Risk Management
+**URL:** `/5_⚠️_Risk_Management`
+
+**Features:**
+
+**Metrics:**
+- Total CVEs
+- Critical CVEs
+- Affected devices
+- Average risk score
+
+**Visualizations:**
+1. **CVE Distribution Heatmap**
+   - CVE ID vs Severity
+   - Color intensity by count
+   - Top 15 CVEs
+
+2. **Firmware Age Analysis**
+   - Bar chart categorized:
+     - < 6 months (green)
+     - 6-12 months (yellow)
+     - 1-2 years (orange)
+     - > 2 years (red)
+
+3. **Top Risky Vendors**
+   - Horizontal bar chart
+   - Sorted by average risk score
+   - Shows device count
+
+4. **CVE Severity Breakdown**
+   - Donut chart
+   - Color-coded by severity level
+
+**Tables:**
+- **Highest Risk Devices** - Top 20 sorted by risk score
+  - IP, vendor, model, firmware, risk score, severity, country, CVE count
+  - Color-coded severity cells
+  - Export to CSV
+
+- **All Vulnerabilities** - Expandable detailed list
+  - CVE ID, severity, CVSS score, description, device IP, published date
+
+**Purpose:** Vulnerability prioritization and remediation planning
+
+---
+
+## 🎨 Design System
+
+### Colors
+- **Primary Gradient:** `#667eea` → `#764ba2` (purple)
+- **Success:** `#10b981` (green)
+- **Warning:** `#f59e0b` (amber)
+- **Danger:** `#dc2626` (red)
+- **Info:** `#06b6d4` (cyan)
+
+### Severity Color Coding
+- **Critical:** `#dc2626` (red)
+- **High:** `#ea580c` (dark orange)
+- **Medium:** `#f59e0b` (amber)
+- **Low:** `#10b981` (green)
+- **Safe:** `#06b6d4` (cyan)
+
+### Charts
+- **Plotly** for interactive visualizations
+- **Folium** for geographic mapping
+- **Streamlit native** components for tables
+
+---
+
+## 🔧 Navigation
+
+### Sidebar (Auto-generated by Streamlit)
+- Automatically shows all pages in `pages/` folder
+- Numbered and emoji-labeled for easy identification
+- Collapsible for full-screen views
+
+### Home Page Navigation
+- Navigation cards for each section
+- Quick action buttons
+- Feature highlights
+
+---
+
+## 📊 Data Flow
+
+1. **Backend API** (`http://127.0.0.1:8000`)
+   - FastAPI endpoints
+   - Database operations
+   - Shodan API integration
+   - ML predictions
+
+2. **Frontend Pages**
+   - Fetch data via `requests`
+   - Cache with `@st.cache_data(ttl=30)`
+   - Interactive filtering and visualization
+   - Export functionality
+
+---
+
+## 🚀 Quick Start
+
+1. **Start Backend:**
+   ```powershell
+   uvicorn backend.main_api:app --reload --host 127.0.0.1 --port 8000
+   ```
+
+2. **Start Dashboard:**
+   ```powershell
+   streamlit run dashboard/app_home.py --server.port 8501
+   ```
+
+3. **Navigate:**
+   - Open `http://localhost:8501`
+   - Use sidebar or navigation cards
+   - Start with Device Discovery to scan network
+   - View results in Dashboard
+   - Use Global Radar for worldwide search
+
+---
+
+## 📝 Notes
+
+- **Multi-page routing** is handled automatically by Streamlit
+- All pages are independent and can be accessed directly
+- Session state is preserved across page navigation
+- Data is cached for 30 seconds to reduce API calls
+- All charts are interactive (zoom, pan, hover details)
+
+---
+
+## 🔐 API Requirements
+
+- **Shodan API Key** in `config/settings.json`
+- **Backend running** on port 8000
+- **CVE API** enabled for vulnerability lookups
+
+---
+
+## 🎯 Next Steps
+
+1. Run initial network scan in Device Discovery
+2. View aggregated metrics in Dashboard
+3. Search global devices in Global Radar
+4. Set up scheduled scans for automation
+5. Monitor risks in Risk Management page

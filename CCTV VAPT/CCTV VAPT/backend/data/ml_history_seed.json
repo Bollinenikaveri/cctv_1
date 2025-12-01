@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "date": "2025-11-15T00:00:00Z",
+      "predicted_vulnerabilities": 4,
+      "confidence": 0.88,
+      "samples": [
+        {"cve": "CVE-2024-2345", "title": "Buffer overflow in ONVIF service", "severity": "Critical", "predicted_date": "2025-11-15T00:00:00Z", "likelihood": 0.92}
+      ]
+    },
+    {
+      "date": "2025-11-16T00:00:00Z",
+      "predicted_vulnerabilities": 3,
+      "confidence": 0.75,
+      "samples": [
+        {"cve": "CVE-2022-3456", "title": "Default credential acceptance on web UI", "severity": "High", "predicted_date": "2025-11-16T00:00:00Z", "likelihood": 0.83}
+      ]
+    },
+    {
+      "date": "2025-11-17T00:00:00Z",
+      "predicted_vulnerabilities": 6,
+      "confidence": 0.81,
+      "samples": [
+        {"cve": "CVE-2023-1234", "title": "Unauthenticated RTSP stream access", "severity": "High", "predicted_date": "2025-11-17T00:00:00Z", "likelihood": 0.79}
+      ]
+    },
+    {
+      "date": "2025-11-18T00:00:00Z",
+      "predicted_vulnerabilities": 2,
+      "confidence": 0.67,
+      "samples": []
+    },
+    {
+      "date": "2025-11-19T00:00:00Z",
+      "predicted_vulnerabilities": 8,
+      "confidence": 0.9,
+      "samples": [
+        {"cve": "CVE-2021-4567", "title": "Weak encryption in firmware update", "severity": "Medium", "predicted_date": "2025-11-19T00:00:00Z", "likelihood": 0.86}
+      ]
+    },
+    {
+      "date": "2025-11-20T00:00:00Z",
+      "predicted_vulnerabilities": 5,
+      "confidence": 0.73,
+      "samples": []
+    },
+    {
+      "date": "2025-11-21T00:00:00Z",
+      "predicted_vulnerabilities": 7,
+      "confidence": 0.8,
+      "samples": [
+        {"cve": "CVE-2020-5678", "title": "Information disclosure via snapshot endpoint", "severity": "Low", "predicted_date": "2025-11-21T00:00:00Z", "likelihood": 0.72}
+      ]
+    }
+  ],
+  "future_summary": {
+    "window_days": 7,
+    "predicted_total": 35,
+    "top_vulnerabilities": [
+      {"cve": "CVE-2024-2345", "title": "Buffer overflow in ONVIF service", "severity": "Critical", "predicted_date": "2025-11-15T00:00:00Z", "likelihood": 0.92},
+      {"cve": "CVE-2023-1234", "title": "Unauthenticated RTSP stream access", "severity": "High", "predicted_date": "2025-11-17T00:00:00Z", "likelihood": 0.79},
+      {"cve": "CVE-2021-4567", "title": "Weak encryption in firmware update", "severity": "Medium", "predicted_date": "2025-11-19T00:00:00Z", "likelihood": 0.86}
+    ]
+  }
+}

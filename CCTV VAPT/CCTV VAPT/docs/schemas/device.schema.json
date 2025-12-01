@@ -1,0 +1,29 @@
+{
+  "$id": "device.schema.json",
+  "type": "object",
+  "properties": {
+    "_id": { "type": "string" },
+    "ip": { "type": "string", "format": "ipv4" },
+    "port": { "type": "integer", "minimum": 1, "maximum": 65535 },
+    "vendor": { "type": "string" },
+    "model": { "type": "string" },
+    "firmware_version": { "type": "string" },
+    "status": { "enum": ["online", "offline", "vulnerable", "secure"] },
+    "last_seen": { "type": "string", "format": "date-time" },
+    "geo": {
+      "type": "object",
+      "properties": {
+        "country": { "type": "string" },
+        "city": { "type": "string" },
+        "isp": { "type": "string" },
+        "lat": { "type": "number" },
+        "lon": { "type": "number" },
+        "external": { "type": "boolean" }
+      }
+    }
+  },
+  "required": ["_id", "ip", "port", "status"]
+}
+
+
+

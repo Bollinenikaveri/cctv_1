@@ -1,0 +1,289 @@
+{
+  "ip_address": "10.177.249.159",
+  "timestamp": "2025-11-27T11:07:20.387320",
+  "ports": [
+    {
+      "port": 21,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "ftp",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 22,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "ssh",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 23,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "telnet",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 80,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "http",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 443,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "https",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 554,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "rtsp",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 1900,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "upnp",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 6036,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "x11",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 8000,
+      "protocol": "tcp",
+      "state": "open",
+      "service": "http-alt",
+      "product": "Happytimesoft",
+      "version": "",
+      "banner": "Happytimesoft",
+      "scripts": {}
+    },
+    {
+      "port": 8080,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "http-proxy",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 8443,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "https-alt",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 8899,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "ospf-lite",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 9000,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "cslistener",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    },
+    {
+      "port": 37777,
+      "protocol": "tcp",
+      "state": "closed",
+      "service": "unknown",
+      "product": "",
+      "version": "",
+      "banner": "",
+      "scripts": {}
+    }
+  ],
+  "services": [],
+  "onvif": {},
+  "rtsp": {},
+  "firmware": {},
+  "vulnerabilities": [],
+  "vuln_count": 0,
+  "country": "Unknown",
+  "city": "Unknown",
+  "latitude": null,
+  "longitude": null,
+  "open_ports_count": 1,
+  "os_guess": "Unknown",
+  "mac_address": null,
+  "mac_vendor": null,
+  "hostnames": [],
+  "hostname": "Unknown",
+  "nse_results": {},
+  "device_type": "DVR/NVR",
+  "risk_score": 15,
+  "attack_path": [
+    {
+      "step": 1,
+      "phase": "Reconnaissance",
+      "action": "Port scanning and service enumeration",
+      "details": "Discovered 1 open ports",
+      "tools": [
+        "nmap",
+        "masscan"
+      ],
+      "difficulty": "Easy",
+      "detected": true
+    },
+    {
+      "step": 2,
+      "phase": "Service Enumeration",
+      "action": "Identify exposed services and versions",
+      "details": "Services: http-alt",
+      "tools": [
+        "nmap -sV",
+        "banner grabbing"
+      ],
+      "difficulty": "Easy",
+      "detected": true
+    },
+    {
+      "step": 3,
+      "phase": "Vulnerability Discovery",
+      "action": "Identify CVEs and misconfigurations",
+      "details": "Found 0 vulnerabilities",
+      "tools": [
+        "CVE databases",
+        "exploit-db"
+      ],
+      "difficulty": "Medium",
+      "detected": false
+    },
+    {
+      "step": 4,
+      "phase": "Authentication Bypass",
+      "action": "Brute force or exploit authentication vulnerabilities",
+      "details": "May require brute force or CVE exploitation",
+      "tools": [
+        "Hydra",
+        "Metasploit"
+      ],
+      "difficulty": "Medium",
+      "detected": false
+    },
+    {
+      "step": 7,
+      "phase": "Persistence",
+      "action": "Establish backdoor via Telnet",
+      "details": "Telnet service allows persistent access",
+      "tools": [
+        "netcat",
+        "custom backdoor"
+      ],
+      "difficulty": "Medium",
+      "detected": true,
+      "impact": "Critical"
+    },
+    {
+      "step": 8,
+      "phase": "Lateral Movement",
+      "action": "Pivot to internal network",
+      "details": "Use compromised camera as pivot point",
+      "tools": [
+        "SSH tunneling",
+        "proxychains"
+      ],
+      "difficulty": "Hard",
+      "detected": false
+    }
+  ],
+  "mitigations": [
+    {
+      "priority": 1,
+      "severity": "Medium",
+      "issue": "Lack of Network Segmentation",
+      "description": "Camera accessible from general network",
+      "recommendation": "Isolate cameras in dedicated VLAN",
+      "steps": [
+        "Create dedicated camera VLAN",
+        "Move all cameras to camera VLAN",
+        "Implement firewall rules",
+        "Allow only necessary traffic (NVR, management)",
+        "Block internet access for cameras",
+        "Monitor camera network traffic"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-7",
+        "CIS Controls 12.2"
+      ],
+      "effort": "High",
+      "impact": "Medium"
+    },
+    {
+      "priority": 2,
+      "severity": "Low",
+      "issue": "General Security Hardening",
+      "description": "Additional security measures recommended",
+      "recommendation": "Implement comprehensive hardening checklist",
+      "steps": [
+        "Enable audit logging",
+        "Configure NTP for time synchronization",
+        "Disable unused services and protocols",
+        "Set strong SNMP community strings or disable SNMP",
+        "Implement rate limiting for login attempts",
+        "Regular security audit schedule",
+        "Document camera locations and configurations"
+      ],
+      "compliance": [
+        "NIST 800-53 AU-2",
+        "CIS Benchmark"
+      ],
+      "effort": "High",
+      "impact": "Low"
+    }
+  ],
+  "port": 8000,
+  "vendor": "Unknown",
+  "version": "Unknown",
+  "product": "Unknown Device"
+}
